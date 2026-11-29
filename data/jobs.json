@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T14:56:28.220294+00:00",
-  "total_count": 35,
+  "updated_at": "2026-11-29T14:56:10.940508+00:00",
+  "total_count": 49,
   "jobs": [
     {
       "id": "karriere-10036534",
@@ -13,7 +13,7 @@
       "description": "Engineers ensure the excellence of our intercom solutions by designing, developing, and maintaining its core business logic. They contribute to test automation, solve complex technical challenges, and act as experts across projects.",
       "url": "https://www.karriere.at/jobs/10036534",
       "source": "Karriere.at",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -34,37 +34,6 @@
       "first_seen": "2026-11-28"
     },
     {
-      "id": "karriere-10038403",
-      "title": "Data Engineer (all genders)",
-      "company": "smaXtec animal care GmbH",
-      "company_logo": "https://kcdn.at/company/109630/3563559/logo.companysquare.png",
-      "location": "Graz",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "We are looking for a motivated Data Engineer to join our Data Engineering team. In this role, you will build reliable data models, pipelines, and data products that help teams across smaXtec make better decisions and run operational use cases with high-quality data.",
-      "url": "https://www.karriere.at/jobs/10038403",
-      "source": "Karriere.at",
-      "posted_at": "2026-11-28",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Graz",
-      "salary": {
-        "min": 42000,
-        "max": 42000,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 42000,
-        "annual_max": 42000,
-        "raw": "EUR 42,000 per year",
-        "label": "€42k+ /yr"
-      },
-      "cities": [
-        "Graz"
-      ],
-      "first_seen": "2026-11-09"
-    },
-    {
       "id": "karriere-10040106",
       "title": "Analytics Engineer (m/w/d) — BI & Data Products",
       "company": "karriere.at",
@@ -75,7 +44,7 @@
       "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds the data platform and analytical products that enable informed business decisions across the group.",
       "url": "https://www.karriere.at/jobs/10040106",
       "source": "Karriere.at",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -97,6 +66,37 @@
       "first_seen": "2026-11-24"
     },
     {
+      "id": "karriere-10038403",
+      "title": "Data Engineer (all genders)",
+      "company": "smaXtec animal care GmbH",
+      "company_logo": "https://kcdn.at/company/109630/3563559/logo.companysquare.png",
+      "location": "Graz",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "We are looking for a motivated Data Engineer to join our Data Engineering team. In this role, you will build reliable data models, pipelines, and data products that help teams across smaXtec make better decisions and run operational use cases with high-quality data.",
+      "url": "https://www.karriere.at/jobs/10038403",
+      "source": "Karriere.at",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Graz",
+      "salary": {
+        "min": 42000,
+        "max": 42000,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 42000,
+        "annual_max": 42000,
+        "raw": "EUR 42,000 per year",
+        "label": "€42k+ /yr"
+      },
+      "cities": [
+        "Graz"
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
       "id": "karriere-10038618",
       "title": "Cloud Data Platform Engineer (m/w/d)",
       "company": "karriere.at",
@@ -107,7 +107,7 @@
       "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds and operates the data platform that enables reliable data integration, analytics, reporting, and AI use cases across the group.",
       "url": "https://www.karriere.at/jobs/10038618",
       "source": "Karriere.at",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -139,7 +139,7 @@
       "description": "Join us for the \"Pathways to Google Data Centers\" event on 12th November, 2026, an evening in Kronstorf where you can explore high-impact career opportunities, meet the team, and see how your skilled background fits into our shared future.",
       "url": "https://www.karriere.at/jobs/10037173",
       "source": "Karriere.at",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Junior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -160,6 +160,37 @@
       "first_seen": "2026-11-02"
     },
     {
+      "id": "karriere-10038613",
+      "title": "Head of Shop Management & Data & Analytics (f/m/x)",
+      "company": "woom GmbH",
+      "company_logo": "https://kcdn.at/company/113871/3806964/woom-logotype-claim-margin-4k--1---1-.companysquare.png",
+      "location": "Wien",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "At woom, we create magical cycling moments for kids and families worldwide.",
+      "url": "https://www.karriere.at/jobs/10038613",
+      "source": "Karriere.at",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "8+ years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 6000,
+        "max": 6000,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 84000,
+        "annual_max": 84000,
+        "raw": "EUR 6,000 per month",
+        "label": "€84k+ /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "karriere-10040524",
       "title": "AI Automation Specialist & Executive Assistant to the C-Level (f/m/d)",
       "company": "Holzkern - Time for Nature GmbH",
@@ -170,7 +201,7 @@
       "description": "As our AI & Automation Specialist (f/m/d) , you will work closely with our CEO and CMO to fundamentally improve how we work through AI, automation, and technology.",
       "url": "https://www.karriere.at/jobs/10040524",
       "source": "Karriere.at",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "1+ years exp",
@@ -191,6 +222,68 @@
       "first_seen": "2026-11-27"
     },
     {
+      "id": "karriere-10037729",
+      "title": "AI & Automation Engineer (f/m/x)",
+      "company": "MP Corporate Finance GmbH",
+      "company_logo": "https://kcdn.at/company/23941/3796670/untitled-design--2-.companysquare.png",
+      "location": "Wien",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "You don't just enjoy writing code -- you want to see it used on live deals ? You thrive in a fast-paced, dynamic environment where finance meets technology ? Working alongside colleagues from more than 25 countries on cross-border M&A transactions across Europe is something that...",
+      "url": "https://www.karriere.at/jobs/10037729",
+      "source": "Karriere.at",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 3143,
+        "max": 3143,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 44002,
+        "annual_max": 44002,
+        "raw": "EUR 3,143 per month",
+        "label": "€44k+ /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "karriere-10040134",
+      "title": "Cloud Architect (m/f/d)",
+      "company": "Therefore Corporation GmbH",
+      "company_logo": "https://kcdn.at/company/13033/345511/logo-therefore-corporation-gmbh.companysquare.gif",
+      "location": "Mödling",
+      "category": "DevOps & Cloud",
+      "tags": [],
+      "description": "Corporation is at the forefront of information management software, empowering companies around the world. Are you interested in joining a dynamic team on a mission to set a new global benchmark for information management?",
+      "url": "https://www.karriere.at/jobs/10040134",
+      "source": "Karriere.at",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Austria (Other)",
+      "salary": {
+        "min": 45738,
+        "max": 45738,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 45738,
+        "annual_max": 45738,
+        "raw": "EUR 45,738 per year",
+        "label": "€45.7k+ /yr"
+      },
+      "cities": [
+        "Austria (Other)"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "karriere-10039363",
       "title": "DevOps Engineer (Cloud Infrastructure)",
       "company": "AMRAX",
@@ -201,7 +294,7 @@
       "description": "Help us run and evolve the AWS infrastructure behind our spatial computing and AI products.",
       "url": "https://www.karriere.at/jobs/10039363",
       "source": "Karriere.at",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -232,7 +325,7 @@
       "description": "Austria is a full system provider and global supplier of train control technology and traffic management systems (f.",
       "url": "https://www.karriere.at/jobs/10037275",
       "source": "Karriere.at",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -253,108 +346,132 @@
       "first_seen": "2026-10-28"
     },
     {
-      "id": "arbeitnow-remote-senior-financial-systems-engineer-9820",
-      "title": "Senior Financial Systems Engineer (m/f/d)",
-      "company": "Berlitz",
-      "company_logo": "",
-      "location": "Germany Remote",
-      "category": "Data & AI",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " We're building a new global Berlitz, and this is your opportunity to help shape it. Nearly 150 years of expertise, meeting the ambition and technology to power a new era of learning.   If you are the kind of person who thrives in a fast-paced environment, isn’t afraid of a blank...",
-      "url": "https://www.arbeitnow.com/jobs/companies/berlitz/remote-senior-financial-systems-engineer-9820",
-      "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-11-28",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "150+ years exp",
-      "city": "Remote",
-      "cities": [
-        "Remote"
-      ],
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "arbeitnow-staff-backend-engineer-search-features-apis-sabr-munich-460585",
-      "title": "Staff Backend Engineer - Search Features & APIs (SABR)",
-      "company": "Constructor",
+      "id": "arbeitnow-remote-senior-data-scientist-476639",
+      "title": "Senior Data Scientist",
+      "company": "Duck Duck Go",
       "company_logo": "",
       "location": "Remote",
       "category": "Data & AI",
       "tags": [
-        "Engineering"
+        "Data Science"
       ],
-      "description": "  About us  Launched in 2019, Constructor is an AI-first e-commerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains.   About the team  The SAB...",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585",
+      "description": "  Who We Are   Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on  M...",
+      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 190500,
+        "max": 190500,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 190500,
+        "annual_max": 190500,
+        "raw": "USD 190,500 per year",
+        "label": "$190.5k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "arbeitnow-remote-senior-product-engineer-ims-all-genders-berlin-209908",
+      "title": "Senior Product Engineer, IMS (all genders)",
+      "company": "Distribusion Technologies",
+      "company_logo": "",
+      "location": "Remote job",
+      "category": "Data & AI",
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "description": "  About us Distribusion  is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, and ferry operator...",
+      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "arbeitnow-remote-solutions-engineer-erp-integrations-expert-149931",
+      "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
+      "company": "Luminovo GmbH",
+      "company_logo": "",
+      "location": "🇪🇺 Europe (remote)",
+      "category": "Data & AI",
+      "tags": [
+        "Revenue"
+      ],
+      "description": " From autonomous vehicles to medical devices, we believe the electronics industry is at the heart of global innovation - and we’re here to remove the bottlenecks that slow it down.  Luminovo helps innovators to bring new electronic products to life - faster, cheaper, and more sus...",
+      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
       "city": "Remote",
       "salary": {
-        "min": 110000,
-        "max": 130000,
-        "currency": "USD",
-        "period": "year",
-        "annual_min": 110000,
-        "annual_max": 130000,
-        "raw": "$110k–$130k usd",
-        "label": "$110k–130k /yr"
-      },
-      "cities": [
-        "Remote"
-      ],
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "arbeitnow-remote-senior-data-scientist-118803",
-      "title": "Senior Data Scientist (m/f/d)",
-      "company": "Sport Alliance GmbH",
-      "company_logo": "",
-      "location": "Remote (Germany)",
-      "category": "Data & AI",
-      "tags": [
-        "Data Operations"
-      ],
-      "description": " \n Join Sport Alliance’s Data Products team and build ML solutions for Magicline and PerfectGym Next, used by thousands of fitness businesses and millions of members. \n You’ll work closely with engineers and product managers to take ML use cases from idea to production, with plen...",
-      "url": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803",
-      "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-11-28",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Remote",
-      "salary": {
-        "min": 80000,
-        "max": 90000,
+        "min": 63900,
+        "max": 73500,
         "currency": "EUR",
         "period": "year",
-        "annual_min": 80000,
-        "annual_max": 90000,
-        "raw": "eur 80,000 – eur 90,000",
-        "label": "€80k–90k /yr"
+        "annual_min": 63900,
+        "annual_max": 73500,
+        "raw": "EUR 63,900 - 73,500 per year",
+        "label": "€63.9k–73.5k /yr"
       },
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-11-28"
+      "first_seen": "2026-11-29"
     },
     {
-      "id": "arbeitnow-remote-senior-software-engineer-canvas-core-86264",
-      "title": "Senior Software Engineer, Canvas Core",
-      "company": "Mural",
+      "id": "arbeitnow-software-engineer-london-60066",
+      "title": "Software Engineer",
+      "company": "Griffin",
       "company_logo": "",
-      "location": "United Kingdom Remote",
+      "location": "London or remote within the UK",
       "category": "Data & AI",
       "tags": [
         "Engineering"
       ],
-      "description": "   ABOUT THE TEAM  The Canvas Core team builds and maintains the foundational platform that powers Mural’s visual thinking experience. This includes the infinite canvas, key editor components, document editing behaviors, asset management, real-time collaboration, and the systems ...",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mural/remote-senior-software-engineer-canvas-core-86264",
+      "description": "  About Griffin   Hi, we’re Griffin. We’re a fully regulated UK bank that powers the accounts and payments offerings of product-led fintechs and platforms like Uber, Yonder, Prosper, and Sidekick. By doing the heavy lifting behind the scenes, our customers can focus on what they ...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-london-60066",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "arbeitnow-remote-senior-backend-engineer-core-devops-434401",
+      "title": "Senior Backend Engineer, Core DevOps",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "DevOps Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -362,7 +479,76 @@
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-11-28"
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "arbeitnow-remote-demo-architect-emea-321592",
+      "title": "Demo Architect, EMEA",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "SA"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-demo-architect-emea-321592",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "arbeitnow-remote-data-scientist-enterprise-analytics-492606",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Data"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "arbeitnow-presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
+      "title": "Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)",
+      "company": "purestorage",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Sales"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companie...",
+      "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
     },
     {
       "id": "arbeitnow-remote-software-engineer-clinical-ai-devices-paris-414322",
@@ -378,7 +564,7 @@
       "description": "  Job Summary   In the Clinical AI Devices team, the Software Engineer is primarily responsible for building and maintaining software in the Clinical AI domain, from wrapping deep learning models into containerized medical devices, to integration with other systems. This work spa...",
       "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -399,35 +585,252 @@
       "first_seen": "2026-11-28"
     },
     {
-      "id": "jobicy-157670",
-      "title": "Senior Engineering Manager, Grafana Frontend | Ireland | Remote",
-      "company": "Grafana Labs",
-      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/11/42a3c42246467ec231dd876e92b63452.jpeg",
+      "id": "jobicy-164887",
+      "title": "Manual QA Engineer (Game Client)",
+      "company": "Playson",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/6f266d9c-221-1.png",
+      "location": "Europe",
+      "category": "Software Engineering",
+      "tags": [],
+      "description": "Playson is a leading online gaming supplier, founded in 2012, which has developed worldwide recognition in the industry. We offer complete gaming solutions based on the latest technologies and detailed market analysis for the leading iGaming operators. We are seeking a highly ski...",
+      "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 60000,
+        "max": 60000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 60000,
+        "annual_max": 60000,
+        "raw": "$60,000",
+        "label": "$60k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "jobicy-164853",
+      "title": "Site Reliability Engineer in Hardware Infrastructure",
+      "company": "Nebius",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
       "location": "Europe",
       "category": "Data & AI",
       "tags": [],
-      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interope...",
-      "url": "https://jobicy.com/jobs/157670-senior-engineering-manager-grafana-frontend-ireland-remote",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b...",
+      "url": "https://jobicy.com/jobs/164853-site-reliability-engineer-in-hardware-infrastructure-2",
       "source": "Jobicy / Stepstone Partner Network",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 170000,
+        "max": 170000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 170000,
+        "annual_max": 170000,
+        "raw": "$170,000",
+        "label": "$170k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "jobicy-164851",
+      "title": "Senior Technical Program Manager - New Data Center Launches",
+      "company": "Nebius",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+      "location": "Europe",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b...",
+      "url": "https://jobicy.com/jobs/164851-senior-technical-program-manager-new-data-center-launches-2",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
       "city": "Remote",
       "salary": {
-        "min": 133600,
-        "max": 160320,
-        "currency": "EUR",
+        "min": 165000,
+        "max": 165000,
+        "currency": "USD",
         "period": "year",
-        "annual_min": 133600,
-        "annual_max": 160320,
-        "raw": "EUR 133,600 - 160,320 per year",
-        "label": "€133.6k–160.3k /yr"
+        "annual_min": 165000,
+        "annual_max": 165000,
+        "raw": "$165,000",
+        "label": "$165k+ /yr"
       },
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-11-28"
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "jobicy-164849",
+      "title": "Senior Technical Product Manager - Inference Platform",
+      "company": "Nebius",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+      "location": "Europe",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b...",
+      "url": "https://jobicy.com/jobs/164849-senior-technical-product-manager-inference-platform",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 175000,
+        "max": 175000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 175000,
+        "annual_max": 175000,
+        "raw": "$175,000",
+        "label": "$175k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "jobicy-164847",
+      "title": "Senior Technical Product Manager - AI Compute Platform",
+      "company": "Nebius",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+      "location": "Europe",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b...",
+      "url": "https://jobicy.com/jobs/164847-senior-technical-product-manager-ai-compute-platform-2",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 190000,
+        "max": 190000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 190000,
+        "annual_max": 190000,
+        "raw": "$190,000",
+        "label": "$190k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "jobicy-164845",
+      "title": "Senior Systems HPC Engineer",
+      "company": "Nebius",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+      "location": "Europe",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b...",
+      "url": "https://jobicy.com/jobs/164845-senior-systems-hpc-engineer-2",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 160000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 160000,
+        "annual_max": 160000,
+        "raw": "$160,000",
+        "label": "$160k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "jobicy-164843",
+      "title": "Senior System Engineer (CloudGate)",
+      "company": "Nebius",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+      "location": "Europe",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b...",
+      "url": "https://jobicy.com/jobs/164843-senior-system-engineer-cloudgate-2",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 145000,
+        "max": 145000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 145000,
+        "annual_max": 145000,
+        "raw": "$145,000",
+        "label": "$145k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "jobicy-164841",
+      "title": "Senior Software Engineer (YDB Team)",
+      "company": "Nebius",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+      "location": "Europe",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of b...",
+      "url": "https://jobicy.com/jobs/164841-senior-software-engineer-ydb-team-2",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-11-29",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 155000,
+        "max": 155000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 155000,
+        "annual_max": 155000,
+        "raw": "$155,000",
+        "label": "$155k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-11-29"
     },
     {
       "id": "remotive-2091137",
@@ -648,7 +1051,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274427",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -679,7 +1082,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274379",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -710,7 +1113,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/273301",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -741,7 +1144,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/270413",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Junior",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -772,7 +1175,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/272680",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -803,7 +1206,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/273190",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -834,7 +1237,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of Advanced Computing Austria and AIT. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/273043",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -865,7 +1268,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of Advanced Computing Austria and AIT.  It brings together top-level expertise in high-performance computing, artif...",
       "url": "https://jobs.ait.ac.at/Job/273044",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -896,7 +1299,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of AIT and Advanced Computing Austria. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/266176",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -927,7 +1330,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/270960",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1055,7 +1458,7 @@
       "description": "Your role in the team As a Senior Platform & Security Engineer, you are the hands-on solution architect for our cloud platform, security, and AI agent infrastructure.",
       "url": "https://en.devjobs.at/job/094e5c76b93310d9da5e22234dd0741b",
       "source": "DEVjobs.at",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
