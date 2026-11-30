@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026-11-29T14:56:21.268798+00:00",
-  "total_count": 56,
+  "updated_at": "2026-11-30T18:05:09.666068+00:00",
+  "total_count": 55,
   "theses": [
-    {
-      "id": "ait-thesis-269966",
-      "title": "Master Thesis \"Characterizing features of Driving Dynamics on a Motorcycle Probe Vehicle\"",
-      "degree_level": "Master's Thesis",
-      "institution": "AIT Austrian Institute of Technology",
-      "institution_logo": "https://www.ait.ac.at/fileadmin/templates/img/logo_ait.svg",
-      "department": "CENTER FOR TRANSPORT TECHNOLOGIES",
-      "research_group": "",
-      "location": "Vienna",
-      "duration": "6 months",
-      "workload": "20 hrs/week",
-      "compensation": "€1273 / month",
-      "is_paid": true,
-      "category": "Cybersecurity & Networks",
-      "tags": [
-        "Python",
-        "MATLAB",
-        "Simulation",
-        "Dynamics",
-        "Embedded"
-      ],
-      "language": "English",
-      "description": "{ \"@context\" : \"https://schema.org/\", \"@type\" : \"JobPosting\", \"title\" : \"Master Thesis \"Characterizing features of Driving Dynamics on a Motorcycle Probe Vehicle\" \", \"description\" : \"\", \"datePosted\" : \"2026-07-23\", \"validThrough\" : \"\" ,\"hiringOrganization\" : { \"@type\" : \"Organization\", \"name\" : \"\", \"sameAs\" : \"https://jobs.ait.ac.at\", \"logo\" : \"\" } } Master Thesis \"Characterizing features of Driving Dynamics on a Motorcycle Probe Vehicle\" Navigate to content Accesskey [1] Go to main menu Accessk...",
-      "url": "https://jobs.ait.ac.at/Job/269966",
-      "source": "AIT (Austrian Institute of Technology)",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-10-31"
-    },
     {
       "id": "ait-thesis-273190",
       "title": "Master's Theses \"Machine Learning and Artificial Intelligence for Cyber Security\"",
@@ -56,7 +28,7 @@
       "description": "{ \"@context\" : \"https://schema.org/\", \"@type\" : \"JobPosting\", \"title\" : \"Master's Theses \"Machine Learning and Artificial Intelligence for Cyber Security\"\", \"description\" : \"\", \"datePosted\" : \"2026-10-22\", \"validThrough\" : \"\" ,\"hiringOrganization\" : { \"@type\" : \"Organization\", \"name\" : \"\", \"sameAs\" : \"https://jobs.ait.ac.at\", \"logo\" : \"\" } } Master's Theses \"Machine Learning and Artificial Intelligence for Cyber Security\" Navigate to content Accesskey [1] Go to main menu Accesskey [2] Go to sear...",
       "url": "https://jobs.ait.ac.at/Job/273190",
       "source": "AIT (Austrian Institute of Technology)",
-      "posted_at": "2026-11-29",
+      "posted_at": "2026-11-30",
       "first_seen": "2026-10-31"
     },
     {
@@ -85,7 +57,7 @@
       "description": "{ \"@context\" : \"https://schema.org/\", \"@type\" : \"JobPosting\", \"title\" : \"Master Thesis \"Bi-Static Sensing of UAVs\"\", \"description\" : \"\", \"datePosted\" : \"2026-07-09\", \"validThrough\" : \"\" ,\"hiringOrganization\" : { \"@type\" : \"Organization\", \"name\" : \"\", \"sameAs\" : \"https://jobs.ait.ac.at\", \"logo\" : \"\" } } Master Thesis \"Bi-Static Sensing of UAVs\" Navigate to content Accesskey [1] Go to main menu Accesskey [2] Go to search Accesskey [3] AIT Logo Menü ein (oder ausklappen) Search DEEN DEEN https://ww...",
       "url": "https://jobs.ait.ac.at/Job/269595",
       "source": "AIT (Austrian Institute of Technology)",
-      "posted_at": "2026-11-29",
+      "posted_at": "2026-11-30",
       "first_seen": "2026-10-31"
     },
     {
@@ -114,7 +86,7 @@
       "description": "{ \"@context\" : \"https://schema.org/\", \"@type\" : \"JobPosting\", \"title\" : \"Master Thesis \"Differentiable Ray Tracing for Radio Propagation Modeling\"\", \"description\" : \"\", \"datePosted\" : \"2026-07-09\", \"validThrough\" : \"\" ,\"hiringOrganization\" : { \"@type\" : \"Organization\", \"name\" : \"\", \"sameAs\" : \"https://jobs.ait.ac.at\", \"logo\" : \"\" } } Master Thesis \"Differentiable Ray Tracing for Radio Propagation Modeling\" Navigate to content Accesskey [1] Go to main menu Accesskey [2] Go to search Accesskey [3]...",
       "url": "https://jobs.ait.ac.at/Job/269596",
       "source": "AIT (Austrian Institute of Technology)",
-      "posted_at": "2026-11-29",
+      "posted_at": "2026-11-30",
       "first_seen": "2026-10-31"
     },
     {
@@ -140,11 +112,11 @@
       "description": "{ \"@context\" : \"https://schema.org/\", \"@type\" : \"JobPosting\", \"title\" : \"Masterarbeit \"Elektrochemische Biosensoren für die Nukleinsäuredetektion der Nächsten Generation\"\", \"description\" : \"\", \"datePosted\" : \"2026-08-27\", \"validThrough\" : \"\" ,\"hiringOrganization\" : { \"@type\" : \"Organization\", \"name\" : \"\", \"sameAs\" : \"https://jobs.ait.ac.at\", \"logo\" : \"\" } } Masterarbeit \"Elektrochemische Biosensoren für die Nukleinsäuredetektion der Nächsten Generation\" Navigate to content Accesskey [1] Go to ma...",
       "url": "https://jobs.ait.ac.at/Job/269965",
       "source": "AIT (Austrian Institute of Technology)",
-      "posted_at": "2026-11-29",
+      "posted_at": "2026-11-30",
       "first_seen": "2026-10-31"
     },
     {
-      "id": "tuwien-cg-104129",
+      "id": "tuwien-cg-331777",
       "title": "Master Thesis: High Resolution Vegetation in 3D Maps",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -162,11 +134,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: High Resolution Vegetation in 3D Maps.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/High-Resolution-Vegetation-3D-Maps",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-994644",
+      "id": "tuwien-cg-654994",
       "title": "Master Thesis: Shapes and Fictions of Synthetic Data: Generative Visual Analytics in an Underdetermined World",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -184,11 +156,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Shapes and Fictions of Synthetic Data: Generative Visual Analytics in an Underdetermined World.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Shapes-and-Fictions-Synthetic-Data-Generative-Visual-Analytics-Underdetermined",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-193202",
+      "id": "tuwien-cg-159119",
       "title": "Master Thesis: Generating 3D Assets for Geospatial Visualization (3D Maps)",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -206,11 +178,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Generating 3D Assets for Geospatial Visualization (3D Maps).",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Generating-3D-Assets-Geospatial-Visualization-3D-Maps",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-204013",
+      "id": "tuwien-cg-152500",
       "title": "Master Thesis: Quantifying Texture Compression Quality with Vision-Language Models",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -228,11 +200,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Quantifying Texture Compression Quality with Vision-Language Models.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Quantifying-Texture-Compression-Quality-Vision-Language-Models",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-174555",
+      "id": "tuwien-cg-905997",
       "title": "Master Thesis: Variable Rate Texture Compression",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -250,11 +222,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Variable Rate Texture Compression.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Variable-Rate-Texture-Compression",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-137575",
+      "id": "tuwien-cg-499576",
       "title": "Master Thesis: Traffic Violations",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -272,11 +244,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Traffic Violations.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Traffic-Violations",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-596261",
+      "id": "tuwien-cg-644215",
       "title": "Master Thesis: AI Music Visualization",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -296,11 +268,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: AI Music Visualization.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-AI-Music-Visualization",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-232957",
+      "id": "tuwien-cg-204964",
       "title": "Master Thesis: Improve 3D Scans using RGB",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -318,11 +290,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Improve 3D Scans using RGB.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Improve-3D-Scans-using-RGB",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-880641",
+      "id": "tuwien-cg-827828",
       "title": "Master Thesis: Probabilistic Representations from Scans",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -340,11 +312,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Probabilistic Representations from Scans.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Probabilistic-Representations-Scans",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-468525",
+      "id": "tuwien-cg-454139",
       "title": "Master Thesis: Noisy SDF Meshing",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -362,11 +334,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Noisy SDF Meshing.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Noisy-SDF-Meshing",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-637436",
+      "id": "tuwien-cg-407565",
       "title": "Master Thesis: Volumetric Meshing",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -384,11 +356,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Volumetric Meshing.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Volumetric-Meshing",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-476677",
+      "id": "tuwien-cg-441079",
       "title": "Master Thesis: Plants Modeling for Green Facades",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -406,11 +378,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Plants Modeling for Green Facades.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Plants-Modeling-Green-Facades",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-536524",
+      "id": "tuwien-cg-113774",
       "title": "Master Thesis: Real-Time Multimodal Background for Narratives",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -428,11 +400,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Real-Time Multimodal Background for Narratives.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Real-Time-Multimodal-Background-Narratives",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-895742",
+      "id": "tuwien-cg-365753",
       "title": "Master Thesis: Object 3D Scan Guiding",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -450,11 +422,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Object 3D Scan Guiding.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Object-3D-Scan-Guiding",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-362690",
+      "id": "tuwien-cg-178354",
       "title": "Master Thesis: Traffic Counting",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -472,11 +444,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Traffic Counting.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Traffic-Counting",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-21645",
+      "id": "tuwien-cg-376285",
       "title": "Master Thesis: Experiments with DSL synthesis with LLMs",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -494,11 +466,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Experiments with DSL synthesis with LLMs.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Experiments-DSL-synthesis-LLMs",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-180271",
+      "id": "tuwien-cg-273278",
       "title": "Master Thesis: Sports AR Navigation",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -516,11 +488,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Sports AR Navigation.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Sports-AR-Navigation",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-911593",
+      "id": "tuwien-cg-715483",
       "title": "Master Thesis: Reconstruct Outdoor Scenes",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -538,11 +510,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Reconstruct Outdoor Scenes.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Reconstruct-Outdoor-Scenes",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-479443",
+      "id": "tuwien-cg-442899",
       "title": "Master Thesis: Sharp Features from Scans",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -560,11 +532,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Sharp Features from Scans.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Sharp-Features-Scans",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-923622",
+      "id": "tuwien-cg-846346",
       "title": "Master Thesis: Differentiable Rendering Framework",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -582,11 +554,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Differentiable Rendering Framework.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Differentiable-Rendering-Framework",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-664901",
+      "id": "tuwien-cg-17078",
       "title": "Master Thesis: Global optimization and learning for lighting design",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -604,11 +576,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Global optimization and learning for lighting design.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Global-optimization-and-learning-lighting-design",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-143514",
+      "id": "tuwien-cg-598651",
       "title": "Master Thesis: CycleSafely",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -626,11 +598,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: CycleSafely.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-CycleSafely",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-159149",
+      "id": "tuwien-cg-454783",
       "title": "Master Thesis: Scene Change Detect App",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -648,11 +620,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Scene Change Detect App.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Scene-Change-Detect-App",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-663170",
+      "id": "tuwien-cg-378857",
       "title": "Master Thesis: Using a Drone for Automated 3D Scanning",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -670,11 +642,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Using a Drone for Automated 3D Scanning.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/%E2%82%AC1000-Using-Drone-Automated-3D-Scanning",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-684833",
+      "id": "tuwien-cg-314699",
       "title": "Master Thesis: Real-Time Rendering",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -692,11 +664,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: Real-Time Rendering.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/Real-Time-Rendering",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-cg-296447",
+      "id": "tuwien-cg-134605",
       "title": "Master Thesis: ImNDT: Immersive Workspace for the Analysis of Multidimensional Material Data from Non-Destructive Testing",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -714,11 +686,11 @@
       "description": "Master's thesis project at TU Wien Faculty of Informatics (Institute of Visual Computing and Human-Centered Technology). Focus: Master Thesis: ImNDT: Immersive Workspace for the Analysis of Multidimensional Material Data from Non-Destructive Testing.",
       "url": "https://www.cg.tuwien.ac.at/courses/projekte/ImNDT-Immersive-Workspace-Analysis-Multidimensional-Material-Data-Non-Destructive",
       "source": "TU Wien Faculty of Informatics",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-acin-321938",
+      "id": "tuwien-acin-568226",
       "title": "Master Thesis: Deep Learning for Robot Vision and Manipulation in Cluttered Environments",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -741,11 +713,11 @@
       "description": "Master thesis research project at TU Wien Automation and Control Institute (ACIN) and Telecommunications. Students collaborate on cutting-edge research in Robotic Systems Lab (RSL).",
       "url": "https://www.acin.tuwien.ac.at/bachelor-master-diplomarbeiten/",
       "source": "TU Wien ACIN / Telecommunications",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-acin-953511",
+      "id": "tuwien-acin-458180",
       "title": "Master Thesis: Non-linear Control of Quantum Mechanical States and Laser-Cooled Particles",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -768,11 +740,11 @@
       "description": "Master thesis research project at TU Wien Automation and Control Institute (ACIN) and Telecommunications. Students collaborate on cutting-edge research in Complex Dynamical Systems (CDS).",
       "url": "https://www.acin.tuwien.ac.at/bachelor-master-diplomarbeiten/",
       "source": "TU Wien ACIN / Telecommunications",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-acin-708600",
+      "id": "tuwien-acin-481799",
       "title": "Master Thesis: Autonomous Mobile Manipulation and Trajectory Optimization on Mobile Platforms",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -795,11 +767,11 @@
       "description": "Master thesis research project at TU Wien Automation and Control Institute (ACIN) and Telecommunications. Students collaborate on cutting-edge research in Robotic Systems Lab (RSL).",
       "url": "https://www.acin.tuwien.ac.at/bachelor-master-diplomarbeiten/",
       "source": "TU Wien ACIN / Telecommunications",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tuwien-acin-570783",
+      "id": "tuwien-acin-453939",
       "title": "Master Thesis: Next-Generation MIMO Antenna Array Beamforming for 6G Wireless Telecommunications",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -822,11 +794,11 @@
       "description": "Master thesis research project at TU Wien Automation and Control Institute (ACIN) and Telecommunications. Students collaborate on cutting-edge research in Institute of Telecommunications.",
       "url": "https://www.acin.tuwien.ac.at/bachelor-master-diplomarbeiten/",
       "source": "TU Wien ACIN / Telecommunications",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tugraz-70527",
+      "id": "tugraz-342470",
       "title": "Master Thesis: Microarchitectural Side-Channel Attacks and Hardware Security in Modern CPUs",
       "degree_level": "Master's Thesis",
       "institution": "TU Graz (Graz University of Technology)",
@@ -849,11 +821,11 @@
       "description": "Master's thesis opportunity at TU Graz in ISEC (Applied Information Processing and Communications). Offers direct academic supervision, access to high-performance labs, and joint university/industry research networks.",
       "url": "https://www.isec.tugraz.at/teaching/master-thesis/",
       "source": "TU Graz (ISDS / ISEC)",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tugraz-543218",
+      "id": "tugraz-54661",
       "title": "Master Thesis: Privacy-Preserving Federated Learning with Differential Privacy Guarantees",
       "degree_level": "Master's Thesis",
       "institution": "TU Graz (Graz University of Technology)",
@@ -876,11 +848,11 @@
       "description": "Master's thesis opportunity at TU Graz in Institute of Interactive Systems and Data Science (ISDS / HCC). Offers direct academic supervision, access to high-performance labs, and joint university/industry research networks.",
       "url": "https://www.isec.tugraz.at/teaching/master-thesis/",
       "source": "TU Graz (ISDS / ISEC)",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tugraz-398423",
+      "id": "tugraz-875861",
       "title": "Master Thesis: Explainable AI and Human-in-the-Loop Visual Data Exploration",
       "degree_level": "Master's Thesis",
       "institution": "TU Graz (Graz University of Technology)",
@@ -903,11 +875,11 @@
       "description": "Master's thesis opportunity at TU Graz in Institute of Interactive Systems and Data Science (ISDS / HCC). Offers direct academic supervision, access to high-performance labs, and joint university/industry research networks.",
       "url": "https://www.isec.tugraz.at/teaching/master-thesis/",
       "source": "TU Graz (ISDS / ISEC)",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "tugraz-409393",
+      "id": "tugraz-520135",
       "title": "Master Thesis: Zero-Knowledge Proofs and Post-Quantum Cryptography Implementations",
       "degree_level": "Master's Thesis",
       "institution": "TU Graz (Graz University of Technology)",
@@ -930,33 +902,38 @@
       "description": "Master's thesis opportunity at TU Graz in ISEC (Cryptology & Privacy). Offers direct academic supervision, access to high-performance labs, and joint university/industry research networks.",
       "url": "https://www.isec.tugraz.at/teaching/master-thesis/",
       "source": "TU Graz (ISDS / ISEC)",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "sal-700102",
-      "title": "Master Thesis - Metasurface Characterization​ (all genders)",
+      "id": "sal-photonics-45",
+      "title": "Master Thesis - Brillouin-Active Integrated Photonics",
       "degree_level": "Master's Thesis",
       "institution": "Silicon Austria Labs (SAL)",
       "institution_logo": "https://silicon-austria-labs.com/fileadmin/templates/img/sal_logo.svg",
-      "department": "Electronic Based Systems Research Division",
-      "research_group": "Integrated Photonics & Microelectronics",
-      "location": "Graz",
+      "department": "Sensors and Actuators Division",
+      "research_group": "Integrated Photonics",
+      "location": "Villach",
       "duration": "6 months",
-      "workload": "Paid employment (Collective Agreement)",
-      "compensation": "Paid (Collective Agreement for Non-University Research)",
+      "workload": "Paid employment / 20-38.5 hrs/week",
+      "compensation": "Paid (Collective Agreement)",
       "is_paid": true,
-      "category": "Software & Systems",
-      "tags": [],
+      "category": "Robotics & Hardware",
+      "tags": [
+        "Photonics",
+        "Hardware",
+        "Semiconductors",
+        "Simulation"
+      ],
       "language": "English",
-      "description": "Funded Master's thesis at Silicon Austria Labs (SAL) in Graz. Conduct industry-partnered research in advanced microelectronics, photonics, and sensor systems.",
-      "url": "https://career.silicon-austria-labs.com/Master-Thesis-Metasurface-Characterization-all-genders-eng-j128.html",
+      "description": "Master's thesis project focused on Brillouin-active photonic integrated circuits (PICs), optical waveguiding, and acoustic phonon interaction for high-precision microwave-photonic filtering.",
+      "url": "https://career.silicon-austria-labs.com/Master-Thesis-Brillouin-Active-Integrated-Photonics-all-ge-eng-j45.html",
       "source": "Silicon Austria Labs (SAL)",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "joanneum-612302",
+      "id": "joanneum-676409",
       "title": "Master Thesis: AI-Driven Object Detection and Navigation in Satellite Imagery",
       "degree_level": "Master's Thesis",
       "institution": "JOANNEUM RESEARCH",
@@ -979,11 +956,11 @@
       "description": "Master thesis research project at JOANNEUM RESEARCH in Graz. Work directly with industry partners on real-world applied technology development in DIGITAL - Institute for Information and Communication Technologies.",
       "url": "https://www.joanneum.at/karriere/stellenmarkt-uebersicht/",
       "source": "JOANNEUM RESEARCH",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "joanneum-832598",
+      "id": "joanneum-564575",
       "title": "Master Thesis: Collaborative Human-Robot Interaction and Safety Monitoring in Industrial Workcells",
       "degree_level": "Master's Thesis",
       "institution": "JOANNEUM RESEARCH",
@@ -1006,11 +983,11 @@
       "description": "Master thesis research project at JOANNEUM RESEARCH in Klagenfurt. Work directly with industry partners on real-world applied technology development in ROBOTICS - Institute for Robotics and Mechatronics.",
       "url": "https://www.joanneum.at/karriere/stellenmarkt-uebersicht/",
       "source": "JOANNEUM RESEARCH",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "joanneum-691060",
+      "id": "joanneum-859419",
       "title": "Master Thesis: Sensor Fusion and Real-time Navigation for Connected Vehicles",
       "degree_level": "Master's Thesis",
       "institution": "JOANNEUM RESEARCH",
@@ -1033,11 +1010,11 @@
       "description": "Master thesis research project at JOANNEUM RESEARCH in Graz. Work directly with industry partners on real-world applied technology development in DIGITAL - Institute for Information and Communication Technologies.",
       "url": "https://www.joanneum.at/karriere/stellenmarkt-uebersicht/",
       "source": "JOANNEUM RESEARCH",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "infineon-417307",
+      "id": "infineon-231382",
       "title": "Master Thesis: Dynamische Batterie Charakterisierung und Modellierung (w/m/div)*",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1055,11 +1032,11 @@
       "description": "Master's thesis position at Infineon Technologies Austria in Graz. Research semiconductor technologies, testing methods, and power electronics under the guidance of senior R&D staff.",
       "url": "https://www.karriere.at/jobs/graz",
       "source": "Infineon Austria",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "infineon-913031",
+      "id": "infineon-221013",
       "title": "Master Thesis: Elektrische Charakterisierung von Ladungsansammlungen in GaN HEMTs (w/m/div)*",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1077,11 +1054,11 @@
       "description": "Master's thesis position at Infineon Technologies Austria in Villach. Research semiconductor technologies, testing methods, and power electronics under the guidance of senior R&D staff.",
       "url": "https://www.karriere.at/jobs/villach",
       "source": "Infineon Austria",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "infineon-913031",
+      "id": "infineon-221013",
       "title": "Masterarbeitsthema: Fehlerursachenanalyse von Laborergebnissen mit Hilfe von AI",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1101,11 +1078,11 @@
       "description": "Master's thesis position at Infineon Technologies Austria in Villach. Research semiconductor technologies, testing methods, and power electronics under the guidance of senior R&D staff.",
       "url": "https://www.karriere.at/jobs/villach",
       "source": "Infineon Austria",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "infineon-913031",
+      "id": "infineon-221013",
       "title": "Masterarbeitsthema: Funktionale Chipstrukturen als Imprint-Indikator",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1123,11 +1100,11 @@
       "description": "Master's thesis position at Infineon Technologies Austria in Villach. Research semiconductor technologies, testing methods, and power electronics under the guidance of senior R&D staff.",
       "url": "https://www.karriere.at/jobs/villach",
       "source": "Infineon Austria",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "infineon-913031",
+      "id": "infineon-221013",
       "title": "Masterarbeitsthema: Optimierung der Analogen Testabdeckung eines Halbleiterchips",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1145,11 +1122,11 @@
       "description": "Master's thesis position at Infineon Technologies Austria in Villach. Research semiconductor technologies, testing methods, and power electronics under the guidance of senior R&D staff.",
       "url": "https://www.karriere.at/jobs/villach",
       "source": "Infineon Austria",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "sba-344798",
+      "id": "sba-342202",
       "title": "Master Thesis: Combinatorial Security Testing for Hardware Malware Detection and Hardware Trojans",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1172,11 +1149,11 @@
       "description": "Master's thesis topic offered by SBA Research in Vienna in collaboration with Austrian universities (TU Wien, Uni Wien, TU Graz). Focus: Master Thesis: Combinatorial Security Testing for Hardware Malware Detection and Hardware Trojans.",
       "url": "https://www.sba-research.org/teaching/bachelor-master-phd-thesis-supervision/",
       "source": "SBA Research",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "sba-687222",
+      "id": "sba-98327",
       "title": "Master Thesis: Web Application Security Testing and Automated Content-Injection Generation",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1198,11 +1175,11 @@
       "description": "Master's thesis topic offered by SBA Research in Vienna in collaboration with Austrian universities (TU Wien, Uni Wien, TU Graz). Focus: Master Thesis: Web Application Security Testing and Automated Content-Injection Generation.",
       "url": "https://www.sba-research.org/teaching/bachelor-master-phd-thesis-supervision/",
       "source": "SBA Research",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "sba-375604",
+      "id": "sba-661306",
       "title": "Master Thesis: Privacy-Preserving Machine Learning and Homomorphic Encryption in Federated Systems",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1225,11 +1202,11 @@
       "description": "Master's thesis topic offered by SBA Research in Vienna in collaboration with Austrian universities (TU Wien, Uni Wien, TU Graz). Focus: Master Thesis: Privacy-Preserving Machine Learning and Homomorphic Encryption in Federated Systems.",
       "url": "https://www.sba-research.org/teaching/bachelor-master-phd-thesis-supervision/",
       "source": "SBA Research",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "sba-37933",
+      "id": "sba-751316",
       "title": "Master Thesis: Cryptography Engineering and Protocol Implementations for Digital Identity & Wallets",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1251,11 +1228,11 @@
       "description": "Master's thesis topic offered by SBA Research in Vienna in collaboration with Austrian universities (TU Wien, Uni Wien, TU Graz). Focus: Master Thesis: Cryptography Engineering and Protocol Implementations for Digital Identity & Wallets.",
       "url": "https://www.sba-research.org/teaching/bachelor-master-phd-thesis-supervision/",
       "source": "SBA Research",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "sba-224195",
+      "id": "sba-292912",
       "title": "Master Thesis: IoT/Firmware Security Analysis and RISC-V Open CPU Core Fuzzing",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1278,11 +1255,11 @@
       "description": "Master's thesis topic offered by SBA Research in Vienna in collaboration with Austrian universities (TU Wien, Uni Wien, TU Graz). Focus: Master Thesis: IoT/Firmware Security Analysis and RISC-V Open CPU Core Fuzzing.",
       "url": "https://www.sba-research.org/teaching/bachelor-master-phd-thesis-supervision/",
       "source": "SBA Research",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "dynatrace-558756",
+      "id": "dynatrace-459437",
       "title": "Master Thesis: Large Language Models and Retrieval-Augmented Generation for Cloud Observability",
       "degree_level": "Master's Thesis",
       "institution": "Dynatrace Research Lab",
@@ -1305,11 +1282,11 @@
       "description": "Master's thesis project at Dynatrace in Linz in partnership with Austrian university labs (JKU Linz LIT Open Innovation Center / TU Wien). Focus: Master Thesis: Large Language Models and Retrieval-Augmented Generation for Cloud Observability. Apply via the Dynatrace Thesis Program.",
       "url": "https://www.dynatrace.com/careers/early-careers/#thesis",
       "source": "Dynatrace Research Lab",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "dynatrace-697117",
+      "id": "dynatrace-554831",
       "title": "Master Thesis: Automated Root-Cause Analysis and Causality Graphs in Distributed Cloud Microservices",
       "degree_level": "Master's Thesis",
       "institution": "Dynatrace Research Lab",
@@ -1332,11 +1309,11 @@
       "description": "Master's thesis project at Dynatrace in Vienna in partnership with Austrian university labs (JKU Linz LIT Open Innovation Center / TU Wien). Focus: Master Thesis: Automated Root-Cause Analysis and Causality Graphs in Distributed Cloud Microservices. Apply via the Dynatrace Thesis Program.",
       "url": "https://www.dynatrace.com/careers/early-careers/#thesis",
       "source": "Dynatrace Research Lab",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     },
     {
-      "id": "dynatrace-638034",
+      "id": "dynatrace-563427",
       "title": "Master Thesis: Memory Profiling and JIT Compiler Optimization for Cloud-Native Run-times",
       "degree_level": "Master's Thesis",
       "institution": "Dynatrace Research Lab",
@@ -1359,8 +1336,8 @@
       "description": "Master's thesis project at Dynatrace in Linz in partnership with Austrian university labs (JKU Linz LIT Open Innovation Center / TU Wien). Focus: Master Thesis: Memory Profiling and JIT Compiler Optimization for Cloud-Native Run-times. Apply via the Dynatrace Thesis Program.",
       "url": "https://www.dynatrace.com/careers/early-careers/#thesis",
       "source": "Dynatrace Research Lab",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-29"
+      "posted_at": "2026-11-30",
+      "first_seen": "2026-11-30"
     }
   ]
 }
