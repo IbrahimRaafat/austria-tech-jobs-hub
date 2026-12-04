@@ -1,50 +1,50 @@
 {
-  "updated_at": "2026-12-03T06:06:28.876924+00:00",
-  "total_count": 44,
+  "updated_at": "2026-12-04T06:47:18.117382+00:00",
+  "total_count": 75,
   "jobs": [
     {
-      "id": "karriere-10035993",
-      "title": "Full Stack Developer m/f/x",
-      "company": "BOC Products & Services AG",
-      "company_logo": "https://kcdn.at/company/5003/1714283/logo-boc-products---services-ag.companysquare.gif",
-      "location": "Wien",
-      "category": "Software Engineering",
+      "id": "karriere-10037173",
+      "title": "Water Treatment Technician, Data Centers",
+      "company": "Google",
+      "company_logo": "https://kcdn.at/company/18996/4102235/untitled-1-1x_1-1.companysquare.png",
+      "location": "Kronstorf",
+      "category": "Data & AI",
       "tags": [],
-      "description": "We are an established, internationally successful B2B software manufacturer with over 300 employees from 40 different nations. Internationality and diversity are integral parts of our culture.",
-      "url": "https://www.karriere.at/jobs/10035993",
+      "description": "Join us for the \"Pathways to Google Data Centers\" event on 12th November, 2026, an evening in Kronstorf where you can explore high-impact career opportunities, meet the team, and see how your skilled background fits into our shared future.",
+      "url": "https://www.karriere.at/jobs/10037173",
       "source": "Karriere.at",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Junior",
       "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Vienna",
+      "experience_level": "2+ years exp",
+      "city": "Austria (Other)",
       "salary": {
-        "min": 3400,
-        "max": 3400,
+        "min": 62000,
+        "max": 63500,
         "currency": "EUR",
-        "period": "month",
-        "annual_min": 47600,
-        "annual_max": 47600,
-        "raw": "EUR 3,400 per month",
-        "label": "€47.6k+ /yr"
+        "period": "year",
+        "annual_min": 62000,
+        "annual_max": 63500,
+        "raw": "EUR 62,000 - 63,500 per year",
+        "label": "€62k–63.5k /yr"
       },
       "cities": [
-        "Vienna"
+        "Austria (Other)"
       ],
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-11-02"
     },
     {
       "id": "karriere-10040106",
-      "title": "Analytics Engineer (m/w/d) — BI & Data Products",
+      "title": "Analytics Engineer (m/w/d) - BI & Data Products",
       "company": "karriere.at",
       "company_logo": "https://kcdn.at/company/136/4011931/logo-karrierepage.companysquare.png",
-      "location": "Wien 2. Bezirk (Leopoldstadt), Linz",
+      "location": "Wien 2. Bezirk (Leopoldstadt)",
       "category": "Data & AI",
       "tags": [],
       "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds the data platform and analytical products that enable informed business decisions across the group.",
       "url": "https://www.karriere.at/jobs/10040106",
       "source": "Karriere.at",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -60,8 +60,7 @@
         "label": "€50k–60k /yr"
       },
       "cities": [
-        "Vienna",
-        "Linz"
+        "Vienna"
       ],
       "first_seen": "2026-11-24"
     },
@@ -76,7 +75,7 @@
       "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds and operates the data platform that enables reliable data integration, analytics, reporting, and AI use cases across the group.",
       "url": "https://www.karriere.at/jobs/10038618",
       "source": "Karriere.at",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -108,7 +107,7 @@
       "description": "We are looking for a motivated Data Engineer to join our Data Engineering team. In this role, you will build reliable data models, pipelines, and data products that help teams across smaXtec make better decisions and run operational use cases with high-quality data.",
       "url": "https://www.karriere.at/jobs/10038403",
       "source": "Karriere.at",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -129,66 +128,35 @@
       "first_seen": "2026-11-09"
     },
     {
-      "id": "karriere-10037173",
-      "title": "Water Treatment Technician, Data Centers",
-      "company": "Google",
-      "company_logo": "https://kcdn.at/company/18996/4102235/untitled-1-1x_1-1.companysquare.png",
-      "location": "Kronstorf",
+      "id": "karriere-10041057",
+      "title": "AI Engineer (w/m/d)",
+      "company": "Helvetia Versicherungen AG",
+      "company_logo": "https://kcdn.at/company/8162/358347/logo-helvetia-versicherungen-ag.companysquare.gif",
+      "location": "Wien 1. Bezirk (Innere Stadt)",
       "category": "Data & AI",
       "tags": [],
-      "description": "Join us for the \"Pathways to Google Data Centers\" event on 12th November, 2026, an evening in Kronstorf where you can explore high-impact career opportunities, meet the team, and see how your skilled background fits into our shared future.",
-      "url": "https://www.karriere.at/jobs/10037173",
+      "description": "Auf Menschen, die technisch talentiert sind, gerne auch im Team Verantwortung übernehmen, warten hier ständig neue Herausforderungen.",
+      "url": "https://www.karriere.at/jobs/10041057",
       "source": "Karriere.at",
-      "posted_at": "2026-12-03",
-      "seniority": "Junior",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
-      "experience_level": "2+ years exp",
-      "city": "Austria (Other)",
-      "salary": {
-        "min": 62000,
-        "max": 63500,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 62000,
-        "annual_max": 63500,
-        "raw": "EUR 62,000 - 63,500 per year",
-        "label": "€62k–63.5k /yr"
-      },
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-11-02"
-    },
-    {
-      "id": "karriere-10038613",
-      "title": "Head of Shop Management & Data & Analytics (f/m/x)",
-      "company": "woom GmbH",
-      "company_logo": "https://kcdn.at/company/113871/3806964/woom-logotype-claim-margin-4k--1---1-.companysquare.png",
-      "location": "Wien",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "At woom, we create magical cycling moments for kids and families worldwide.",
-      "url": "https://www.karriere.at/jobs/10038613",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-03",
-      "seniority": "Junior",
-      "relocation_support": "Not Specified",
-      "experience_level": "8+ years exp",
+      "experience_level": "2-5 years exp",
       "city": "Vienna",
       "salary": {
-        "min": 6000,
-        "max": 6000,
+        "min": 55000,
+        "max": 55000,
         "currency": "EUR",
-        "period": "month",
-        "annual_min": 84000,
-        "annual_max": 84000,
-        "raw": "EUR 6,000 per month",
-        "label": "€84k+ /yr"
+        "period": "year",
+        "annual_min": 55000,
+        "annual_max": 55000,
+        "raw": "EUR 55,000 per year",
+        "label": "€55k+ /yr"
       },
       "cities": [
         "Vienna"
       ],
-      "first_seen": "2026-11-29"
+      "first_seen": "2026-12-04"
     },
     {
       "id": "karriere-10037729",
@@ -201,10 +169,10 @@
       "description": "You don't just enjoy writing code -- you want to see it used on live deals ? You thrive in a fast-paced, dynamic environment where finance meets technology ? Working alongside colleagues from more than 25 countries on cross-border M&A transactions across Europe is something that...",
       "url": "https://www.karriere.at/jobs/10037729",
       "source": "Karriere.at",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Junior",
       "relocation_support": "Not Specified",
-      "experience_level": "0-2 years exp",
+      "experience_level": "5+ years exp",
       "city": "Vienna",
       "salary": {
         "min": 3143,
@@ -222,37 +190,6 @@
       "first_seen": "2026-12-02"
     },
     {
-      "id": "karriere-10039363",
-      "title": "DevOps Engineer (Cloud Infrastructure)",
-      "company": "AMRAX",
-      "company_logo": "https://kcdn.at/company/119723/3491831/amrax-logo_karriere.at.companysquare.jpg",
-      "location": "Urstein (Gemeinde Puch bei Hallein)",
-      "category": "DevOps & Cloud",
-      "tags": [],
-      "description": "Help us run and evolve the AWS infrastructure behind our spatial computing and AI products.",
-      "url": "https://www.karriere.at/jobs/10039363",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-03",
-      "seniority": "Junior",
-      "relocation_support": "Not Specified",
-      "experience_level": "2+ years exp",
-      "city": "Austria (Other)",
-      "salary": {
-        "min": 4061,
-        "max": 4061,
-        "currency": "EUR",
-        "period": "month",
-        "annual_min": 56854,
-        "annual_max": 56854,
-        "raw": "EUR 4,061 per month",
-        "label": "€56.9k+ /yr"
-      },
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-11-17"
-    },
-    {
       "id": "karriere-10037275",
       "title": "Product Owner / Lead - Devops Team (f/m/d)",
       "company": "Hitachi Rail Austria GmbH",
@@ -263,7 +200,7 @@
       "description": "Austria is a full system provider and global supplier of train control technology and traffic management systems (f.",
       "url": "https://www.karriere.at/jobs/10037275",
       "source": "Karriere.at",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Junior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -284,111 +221,106 @@
       "first_seen": "2026-10-28"
     },
     {
-      "id": "arbeitnow-remote-backend-engineer-go-primitives-workflow-engine-124170",
-      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
-      "company": "gitlab",
+      "id": "karriere-10039363",
+      "title": "DevOps Engineer (Cloud Infrastructure)",
+      "company": "AMRAX",
+      "company_logo": "https://kcdn.at/company/119723/3491831/amrax-logo_karriere.at.companysquare.jpg",
+      "location": "Urstein (Gemeinde Puch bei Hallein)",
+      "category": "DevOps & Cloud",
+      "tags": [],
+      "description": "Help us run and evolve the AWS infrastructure behind our spatial computing and AI products.",
+      "url": "https://www.karriere.at/jobs/10039363",
+      "source": "Karriere.at",
+      "posted_at": "2026-12-04",
+      "seniority": "Junior",
+      "relocation_support": "Not Specified",
+      "experience_level": "2+ years exp",
+      "city": "Austria (Other)",
+      "salary": {
+        "min": 4061,
+        "max": 4061,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 56854,
+        "annual_max": 56854,
+        "raw": "EUR 4,061 per month",
+        "label": "€56.9k+ /yr"
+      },
+      "cities": [
+        "Austria (Other)"
+      ],
+      "first_seen": "2026-11-17"
+    },
+    {
+      "id": "arbeitnow-remote-data-engineer-senior-staff-level-226028",
+      "title": "Data Engineer (Senior /Staff level)",
+      "company": "Joko",
       "company_logo": "",
       "location": "Remote",
       "category": "Data & AI",
       "tags": [
-        "Architecture Engineering"
+        "Data & Operations"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-go-primitives-workflow-engine-124170",
+      "description": " At Joko, our mission is to help consumers save time and money when shopping online or in-store.   Founded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money ...",
+      "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-03",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Remote",
-      "cities": [
-        "Remote"
-      ],
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "arbeitnow-remote-lead-java-developer-solution-architect-3-month-contract-london-41253",
-      "title": "Lead Java Developer / Solution Architect (3-month contract)",
-      "company": "gravity9",
-      "company_logo": "",
-      "location": "Remote job",
-      "category": "Data & AI",
-      "tags": [
-        "Remote"
-      ],
-      "description": " gravity9 is recruiting Java engineers and architects for a portfolio of engagements across UK central government. These are large-scale, data-intensive modernisation programmes: replacing legacy systems that carry statutory weight, decomposing monoliths that serve millions of us...",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gravity9/remote-lead-java-developer-solution-architect-3-month-contract-london-41253",
-      "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
+      "experience_level": "5+ years exp",
       "city": "Remote",
+      "salary": {
+        "min": 70000,
+        "max": 100200,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 70000,
+        "annual_max": 100200,
+        "raw": "EUR 70,000 - 100,200 per year",
+        "label": "€70k–100.2k /yr"
+      },
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-04"
     },
     {
-      "id": "arbeitnow-remote-professional-services-technical-architect-emea-194097",
-      "title": "Professional Services Technical Architect, EMEA",
-      "company": "gitlab",
+      "id": "arbeitnow-remote-manager-robotic-sales-engineering-60825",
+      "title": "Manager Robotic Sales Engineering (m/f/d)",
+      "company": "RobCo",
       "company_logo": "",
-      "location": "Remote",
+      "location": "Germany - Remote",
       "category": "Data & AI",
       "tags": [
-        "Consulting Delivery"
+        "Revenue"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
-      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-professional-services-technical-architect-emea-194097",
+      "description": "  About the Role at RobCo   RobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - ha...",
+      "url": "https://www.arbeitnow.com/jobs/companies/robco/remote-manager-robotic-sales-engineering-60825",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-03",
-      "seniority": "Senior",
+      "posted_at": "2026-12-04",
+      "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
       "city": "Remote",
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-04"
     },
     {
-      "id": "arbeitnow-remote-backend-engineer-330980",
-      "title": "Backend Engineer",
-      "company": "Duna",
+      "id": "arbeitnow-remote-senior-sales-engineer-183967",
+      "title": "Senior Sales Engineer",
+      "company": "RobCo",
       "company_logo": "",
-      "location": "Remote (Europe)",
+      "location": "Germany - Remote",
       "category": "Data & AI",
       "tags": [
-        "Engineering"
+        "Revenue"
       ],
-      "description": " At Duna, we see the company as the second product we’re building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work.    Our mission is to redefine identity for the global economy. We’re backed by world...",
-      "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-backend-engineer-330980",
+      "description": "  About the Role at RobCo   RobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - ha...",
+      "url": "https://www.arbeitnow.com/jobs/companies/robco/remote-senior-sales-engineer-183967",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-03",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Remote",
-      "cities": [
-        "Remote"
-      ],
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "arbeitnow-remote-senior-infrastructure-security-engineer-289993",
-      "title": "(Senior) Infrastructure & Security Engineer",
-      "company": "Duna",
-      "company_logo": "",
-      "location": "Remote (Europe)",
-      "category": "Data & AI",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work.  Our mission is to redefine identity for the global economy. We're backed by world-c...",
-      "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-infrastructure-security-engineer-289993",
-      "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -396,7 +328,974 @@
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "arbeitnow-remote-staff-software-engineer-autonomy-480197",
+      "title": "Staff Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Legion"
+      ],
+      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mo...",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 220000,
+        "max": 300000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 220000,
+        "annual_max": 300000,
+        "raw": "USD 220,000 - 300,000 per year",
+        "label": "$220k–300k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "arbeitnow-remote-forward-deployed-engineer-ii-162014",
+      "title": "Forward Deployed Engineer II",
+      "company": "Swarmaero",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Legion"
+      ],
+      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mo...",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-forward-deployed-engineer-ii-162014",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 170000,
+        "max": 220000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 170000,
+        "annual_max": 220000,
+        "raw": "USD 170,000 - 220,000 per year",
+        "label": "$170k–220k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "arbeitnow-remote-software-engineer-autonomy-436420",
+      "title": "Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Legion"
+      ],
+      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mo...",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 170000,
+        "max": 250000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 170000,
+        "annual_max": 250000,
+        "raw": "USD 170,000 - 250,000 per year",
+        "label": "$170k–250k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-163959",
+      "title": "Lead Software Engineer",
+      "company": "BJAK",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/3597740ddc1e-221.webp",
+      "location": "Austria",
+      "category": "Software Engineering",
+      "tags": [],
+      "description": "The Role BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need technical leaders who can solve difficult engineering problems and raise the engineering bar around them. The Lead Software Engineer owns technical...",
+      "url": "https://jobicy.com/jobs/163959-lead-software-engineer-2",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Austria (Other)",
+      "salary": {
+        "min": 170000,
+        "max": 170000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 170000,
+        "annual_max": 170000,
+        "raw": "$170,000",
+        "label": "$170k+ /yr"
+      },
+      "cities": [
+        "Austria (Other)"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158826",
+      "title": "Partner Solutions Architect , AI Builder",
+      "company": "Supabase",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/611d3bfa-221.png",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. Sup...",
+      "url": "https://jobicy.com/jobs/158826-partner-solutions-architect-ai-builder",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 175000,
+        "max": 175000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 175000,
+        "annual_max": 175000,
+        "raw": "$175,000",
+        "label": "$175k+ /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158808",
+      "title": "AI Trainers Network - Vietnamese",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158808-ai-trainers-network-vietnamese",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158807",
+      "title": "AI Trainers Network - Uzbek",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158807-ai-trainers-network-uzbek",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158806",
+      "title": "AI Trainers Network - Ukrainian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158806-ai-trainers-network-ukrainian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158805",
+      "title": "AI Trainers Network - Twi",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158805-ai-trainers-network-twi",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158804",
+      "title": "AI Trainers Network - Turkish",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158804-ai-trainers-network-turkish",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158803",
+      "title": "AI Trainers Network - Thai",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158803-ai-trainers-network-thai",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158802",
+      "title": "AI Trainers Network - Tagalog",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158802-ai-trainers-network-tagalog",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158801",
+      "title": "AI Trainers Network - Swedish",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158801-ai-trainers-network-swedish",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158809",
+      "title": "AI Trainers Network - Welsh",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158809-ai-trainers-network-welsh",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158788",
+      "title": "AI Trainers Network - Maori",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158788-ai-trainers-network-maori",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 205000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 205000,
+        "annual_max": 270000,
+        "raw": "usd 205k–270k",
+        "label": "$205k–270k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158787",
+      "title": "AI Trainers Network - Malay",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158787-ai-trainers-network-malay",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 205000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 205000,
+        "annual_max": 270000,
+        "raw": "usd 205k–270k",
+        "label": "$205k–270k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158784",
+      "title": "AI Trainers Network - Lithuanian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 205000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 205000,
+        "annual_max": 270000,
+        "raw": "usd 205k–270k",
+        "label": "$205k–270k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158797",
+      "title": "AI Trainers Network - Slovenian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158797-ai-trainers-network-slovenian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158796",
+      "title": "AI Trainers Network - Slovak",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158796-ai-trainers-network-slovak",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 205000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 205000,
+        "annual_max": 270000,
+        "raw": "usd 205k–270k",
+        "label": "$205k–270k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158795",
+      "title": "AI Trainers Network - Serbian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158795-ai-trainers-network-serbian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158793",
+      "title": "AI Trainers Network - Portuguese",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158793-ai-trainers-network-portuguese",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 205000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 205000,
+        "annual_max": 270000,
+        "raw": "usd 205k–270k",
+        "label": "$205k–270k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158792",
+      "title": "AI Trainers Network - Polish",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158792-ai-trainers-network-polish",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158791",
+      "title": "AI Trainers Network - Persian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158791-ai-trainers-network-persian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158790",
+      "title": "AI Trainers Network - Norwegian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158790-ai-trainers-network-norwegian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158789",
+      "title": "AI Trainers Network - Mongolian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158789-ai-trainers-network-mongolian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158799",
+      "title": "AI Trainers Network - Southeast Asia Talent Hub (Ex-Singapore Residents)",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158799-ai-trainers-network-southeast-asia-talent-hub-ex-singapore-residents",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158743",
+      "title": "AI Trainers Network - Latvian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158743-ai-trainers-network-latvian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 205000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 205000,
+        "annual_max": 270000,
+        "raw": "usd 205k–270k",
+        "label": "$205k–270k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158741",
+      "title": "AI Trainers Network - Lao",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158741-ai-trainers-network-lao",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 205000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 205000,
+        "annual_max": 270000,
+        "raw": "usd 205k–270k",
+        "label": "$205k–270k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158739",
+      "title": "AI Trainers Network - Kyrgyz",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158739-ai-trainers-network-kyrgyz",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 205000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 205000,
+        "annual_max": 270000,
+        "raw": "usd 205k–270k",
+        "label": "$205k–270k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158737",
+      "title": "AI Trainers Network - Italian",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158737-ai-trainers-network-italian",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "jobicy-158726",
+      "title": "AI Trainers Network - Hebrew",
+      "company": "Welo Global",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "location": "Anywhere",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI....",
+      "url": "https://jobicy.com/jobs/158726-ai-trainers-network-hebrew",
+      "source": "Jobicy / Stepstone Partner Network",
+      "posted_at": "2026-12-04",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "salary": {
+        "min": 120000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year",
+        "annual_min": 120000,
+        "annual_max": 160000,
+        "raw": "usd 120k–160k",
+        "label": "$120k–160k /yr"
+      },
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-04"
     },
     {
       "id": "remotive-2091165",
@@ -460,14 +1359,14 @@
       "experience_level": "5+ years exp",
       "city": "Remote",
       "salary": {
-        "min": 87500,
-        "max": 170500,
+        "min": 50000,
+        "max": 200000,
         "currency": "USD",
         "period": "year",
-        "annual_min": 87500,
-        "annual_max": 170500,
-        "raw": "usd 87,500 - 170,500",
-        "label": "$87.5k–170.5k /yr"
+        "annual_min": 50000,
+        "annual_max": 200000,
+        "raw": "usd 50,000 - 200,000",
+        "label": "$50k–200k /yr"
       },
       "cities": [
         "Remote"
@@ -532,6 +1431,37 @@
         "Remote"
       ],
       "first_seen": "2026-11-08"
+    },
+    {
+      "id": "unjobs-1796274131391",
+      "title": "Auditor, IT and Data Analytics (P3)",
+      "company": "OSCE - Organization for Security and Co-operation in Europe",
+      "company_logo": "",
+      "location": "Vienna",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Auditor, IT and Data Analytics (P3) at OSCE - Organization for Security and Co-operation in Europe in Vienna, Austria.",
+      "url": "https://unjobs.org/vacancies/1796274131391",
+      "source": "UNjobs.org",
+      "posted_at": "2026-12-03",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 7800,
+        "max": 7800,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 109200,
+        "annual_max": 109200,
+        "raw": "eur 7,800",
+        "label": "€109.2k+ /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-12-04"
     },
     {
       "id": "unjobs-1796123102646",
@@ -711,6 +1641,99 @@
       "first_seen": "2026-11-20"
     },
     {
+      "id": "ait-274676",
+      "title": "Internship “Knowledge Graphs, Graph Learning and Agentic AI”",
+      "company": "AIT - CENTER FOR DIGITAL SAFETY & SECURITY",
+      "company_logo": "",
+      "location": "Vienna",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
+      "url": "https://jobs.ait.ac.at/Job/274676",
+      "source": "AIT Austrian Institute of Technology",
+      "posted_at": "2026-12-04",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 1461,
+        "max": 1461,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 20454,
+        "annual_max": 20454,
+        "raw": "eur 1.461,--",
+        "label": "€20.5k+ /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "ait-274677",
+      "title": "Internship “AI-Based Data Harmonization and Decision Support Using LLMs and Multi-Agent Systems”",
+      "company": "AIT - CENTER FOR DIGITAL SAFETY & SECURITY",
+      "company_logo": "",
+      "location": "Vienna",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
+      "url": "https://jobs.ait.ac.at/Job/274677",
+      "source": "AIT Austrian Institute of Technology",
+      "posted_at": "2026-12-04",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 1461,
+        "max": 1461,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 20454,
+        "annual_max": 20454,
+        "raw": "eur 1.461,--",
+        "label": "€20.5k+ /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "ait-274678",
+      "title": "Internship “Analysis and Validation of Telco-Cloud-Edge Infrastructures”",
+      "company": "AIT - CENTER FOR DIGITAL SAFETY & SECURITY",
+      "company_logo": "",
+      "location": "Vienna",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Vacancies\nSearch\nSign in / Sign up\n\nAs Austria's largest research and technology organisation for applied research, we have set ourselves the goal of making substantial contributions to solving the major challenges of our time, climate change and digitisation. To achieve our goal...",
+      "url": "https://jobs.ait.ac.at/Job/274678",
+      "source": "AIT Austrian Institute of Technology",
+      "posted_at": "2026-12-04",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 1461,
+        "max": 1461,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 20454,
+        "annual_max": 20454,
+        "raw": "eur 1.461,--",
+        "label": "€20.5k+ /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-12-04"
+    },
+    {
       "id": "ait-274425",
       "title": "Internship \"Cyber Risk Modeling & Critical Infrastructure Security\"",
       "company": "AIT - CENTER FOR DIGITAL SAFETY & SECURITY",
@@ -721,7 +1744,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274425",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -752,7 +1775,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274428",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -783,7 +1806,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274429",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -814,7 +1837,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274430",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -845,7 +1868,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274427",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -876,7 +1899,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274379",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -907,7 +1930,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/273301",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -938,7 +1961,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/270413",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Junior",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -959,37 +1982,6 @@
       "first_seen": "2026-11-18"
     },
     {
-      "id": "ait-272680",
-      "title": "Data Steward (f/m/d) - AIT Research Acceleration Platform for Energy Conversion and Storage Materials",
-      "company": "AIT - CENTER FOR ENERGY",
-      "company_logo": "",
-      "location": "Vienna",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
-      "url": "https://jobs.ait.ac.at/Job/272680",
-      "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
-      "seniority": "Internship / Student",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Vienna",
-      "salary": {
-        "min": 56784,
-        "max": 56784,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 56784,
-        "annual_max": 56784,
-        "raw": "eur 56.784,--",
-        "label": "€56.8k+ /yr"
-      },
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-11-18"
-    },
-    {
       "id": "ait-273190",
       "title": "Master's Theses \"Machine Learning and Artificial Intelligence for Cyber Security\"",
       "company": "AIT - CENTER FOR DIGITAL SAFETY & SECURITY",
@@ -1000,7 +1992,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/273190",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1031,7 +2023,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of Advanced Computing Austria and AIT. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/273043",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1062,7 +2054,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of Advanced Computing Austria and AIT.  It brings together top-level expertise in high-performance computing, artif...",
       "url": "https://jobs.ait.ac.at/Job/273044",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1093,7 +2085,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of AIT and Advanced Computing Austria. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/266176",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1124,7 +2116,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/270960",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1287,7 +2279,7 @@
       "description": "Your role in the team Reporting to the Director, Division of Information Technology and Chief Information Officer, the Section Head is responsible for the effective and efficient delivery of all internally managed and third-party IT infrastructure, and operations of all...",
       "url": "https://en.devjobs.at/job/0468a6f6245bcf2a05fb286064c473d8",
       "source": "DEVjobs.at",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-04",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
