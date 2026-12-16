@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-16T01:54:11.658533+00:00",
-  "total_count": 55,
+  "updated_at": "2026-12-16T16:40:13.963696+00:00",
+  "total_count": 56,
   "theses": [
+    {
+      "id": "ait-thesis-275154",
+      "title": "Master Thesis \"Einfluss von Schutzgasen auf die Werkstoffeigenschaften additiv gefertigter Duplex-Edelstähle\"",
+      "degree_level": "Master's Thesis",
+      "institution": "AIT Austrian Institute of Technology",
+      "institution_logo": "https://www.ait.ac.at/fileadmin/templates/img/logo_ait.svg",
+      "department": "CENTER FOR TRANSPORT TECHNOLOGIES",
+      "research_group": "",
+      "location": "Neukirchen an der Enknach",
+      "duration": "6 Monate",
+      "workload": "20 hrs/week",
+      "compensation": "€1.200 / month",
+      "is_paid": true,
+      "category": "Cybersecurity & Networks",
+      "tags": [
+        "Embedded"
+      ],
+      "language": "English",
+      "description": "{ \"@context\" : \"https://schema.org/\", \"@type\" : \"JobPosting\", \"title\" : \"Master Thesis \"Einfluss von Schutzgasen auf die Werkstoffeigenschaften additiv gefertigter Duplex-Edelstähle\"\", \"description\" : \"\", \"datePosted\" : \"2026-12-16\", \"validThrough\" : \"\" ,\"hiringOrganization\" : { \"@type\" : \"Organization\", \"name\" : \"\", \"sameAs\" : \"https://jobs.ait.ac.at\", \"logo\" : \"\" } } Master Thesis \"Einfluss von Schutzgasen auf die Werkstoffeigenschaften additiv gefertigter Duplex-Edelstähle\" Navigate to conten...",
+      "url": "https://jobs.ait.ac.at/Job/275154",
+      "source": "AIT (Austrian Institute of Technology)",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-16"
+    },
     {
       "id": "ait-thesis-269965",
       "title": "Masterarbeit \"Elektrochemische Biosensoren für die Nukleinsäuredetektion der Nächsten Generation\"",
@@ -112,7 +136,7 @@
       "first_seen": "2026-10-31"
     },
     {
-      "id": "tuwien-cg-775004",
+      "id": "tuwien-cg-930421",
       "title": "Master Thesis: High Resolution Vegetation in 3D Maps",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -134,7 +158,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-691546",
+      "id": "tuwien-cg-784280",
       "title": "Master Thesis: Shapes and Fictions of Synthetic Data: Generative Visual Analytics in an Underdetermined World",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -156,7 +180,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-166902",
+      "id": "tuwien-cg-607472",
       "title": "Master Thesis: Generating 3D Assets for Geospatial Visualization (3D Maps)",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -178,7 +202,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-604057",
+      "id": "tuwien-cg-606706",
       "title": "Master Thesis: Quantifying Texture Compression Quality with Vision-Language Models",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -200,7 +224,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-625964",
+      "id": "tuwien-cg-946503",
       "title": "Master Thesis: Variable Rate Texture Compression",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -222,7 +246,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-191980",
+      "id": "tuwien-cg-990731",
       "title": "Master Thesis: Traffic Violations",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -244,7 +268,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-891032",
+      "id": "tuwien-cg-637470",
       "title": "Master Thesis: AI Music Visualization",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -268,7 +292,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-893248",
+      "id": "tuwien-cg-931447",
       "title": "Master Thesis: Improve 3D Scans using RGB",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -290,7 +314,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-963133",
+      "id": "tuwien-cg-554285",
       "title": "Master Thesis: Probabilistic Representations from Scans",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -312,7 +336,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-42318",
+      "id": "tuwien-cg-6356",
       "title": "Master Thesis: Noisy SDF Meshing",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -334,7 +358,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-841219",
+      "id": "tuwien-cg-90165",
       "title": "Master Thesis: Volumetric Meshing",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -356,7 +380,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-351158",
+      "id": "tuwien-cg-96463",
       "title": "Master Thesis: Plants Modeling for Green Facades",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -378,7 +402,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-673888",
+      "id": "tuwien-cg-751567",
       "title": "Master Thesis: Real-Time Multimodal Background for Narratives",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -400,7 +424,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-19530",
+      "id": "tuwien-cg-222168",
       "title": "Master Thesis: Object 3D Scan Guiding",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -422,7 +446,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-562961",
+      "id": "tuwien-cg-854329",
       "title": "Master Thesis: Traffic Counting",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -444,7 +468,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-811776",
+      "id": "tuwien-cg-415723",
       "title": "Master Thesis: Experiments with DSL synthesis with LLMs",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -466,7 +490,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-742295",
+      "id": "tuwien-cg-555455",
       "title": "Master Thesis: Sports AR Navigation",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -488,7 +512,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-576119",
+      "id": "tuwien-cg-797033",
       "title": "Master Thesis: Reconstruct Outdoor Scenes",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -510,7 +534,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-615808",
+      "id": "tuwien-cg-213926",
       "title": "Master Thesis: Sharp Features from Scans",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -532,7 +556,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-253489",
+      "id": "tuwien-cg-430461",
       "title": "Master Thesis: Differentiable Rendering Framework",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -554,7 +578,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-98965",
+      "id": "tuwien-cg-637407",
       "title": "Master Thesis: Global optimization and learning for lighting design",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -576,7 +600,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-487420",
+      "id": "tuwien-cg-715483",
       "title": "Master Thesis: CycleSafely",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -598,7 +622,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-333110",
+      "id": "tuwien-cg-572015",
       "title": "Master Thesis: Scene Change Detect App",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -620,7 +644,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-245928",
+      "id": "tuwien-cg-898352",
       "title": "Master Thesis: Using a Drone for Automated 3D Scanning",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -642,7 +666,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-330308",
+      "id": "tuwien-cg-793348",
       "title": "Master Thesis: Real-Time Rendering",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -664,7 +688,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-cg-200586",
+      "id": "tuwien-cg-367951",
       "title": "Master Thesis: ImNDT: Immersive Workspace for the Analysis of Multidimensional Material Data from Non-Destructive Testing",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -686,7 +710,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-acin-602180",
+      "id": "tuwien-acin-280357",
       "title": "Master Thesis: Deep Learning for Robot Vision and Manipulation in Cluttered Environments",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -713,7 +737,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-acin-37096",
+      "id": "tuwien-acin-863263",
       "title": "Master Thesis: Non-linear Control of Quantum Mechanical States and Laser-Cooled Particles",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -740,7 +764,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-acin-663342",
+      "id": "tuwien-acin-368016",
       "title": "Master Thesis: Autonomous Mobile Manipulation and Trajectory Optimization on Mobile Platforms",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -767,7 +791,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tuwien-acin-464561",
+      "id": "tuwien-acin-607882",
       "title": "Master Thesis: Next-Generation MIMO Antenna Array Beamforming for 6G Wireless Telecommunications",
       "degree_level": "Master's Thesis",
       "institution": "TU Wien (Vienna University of Technology)",
@@ -794,7 +818,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tugraz-118573",
+      "id": "tugraz-960010",
       "title": "Master Thesis: Microarchitectural Side-Channel Attacks and Hardware Security in Modern CPUs",
       "degree_level": "Master's Thesis",
       "institution": "TU Graz (Graz University of Technology)",
@@ -821,7 +845,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tugraz-829480",
+      "id": "tugraz-310439",
       "title": "Master Thesis: Privacy-Preserving Federated Learning with Differential Privacy Guarantees",
       "degree_level": "Master's Thesis",
       "institution": "TU Graz (Graz University of Technology)",
@@ -848,7 +872,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tugraz-520915",
+      "id": "tugraz-568729",
       "title": "Master Thesis: Explainable AI and Human-in-the-Loop Visual Data Exploration",
       "degree_level": "Master's Thesis",
       "institution": "TU Graz (Graz University of Technology)",
@@ -875,7 +899,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "tugraz-503221",
+      "id": "tugraz-571404",
       "title": "Master Thesis: Zero-Knowledge Proofs and Post-Quantum Cryptography Implementations",
       "degree_level": "Master's Thesis",
       "institution": "TU Graz (Graz University of Technology)",
@@ -929,7 +953,7 @@
       "first_seen": "2026-11-30"
     },
     {
-      "id": "joanneum-570491",
+      "id": "joanneum-768619",
       "title": "Master Thesis: AI-Driven Object Detection and Navigation in Satellite Imagery",
       "degree_level": "Master's Thesis",
       "institution": "JOANNEUM RESEARCH",
@@ -956,7 +980,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "joanneum-830462",
+      "id": "joanneum-238582",
       "title": "Master Thesis: Collaborative Human-Robot Interaction and Safety Monitoring in Industrial Workcells",
       "degree_level": "Master's Thesis",
       "institution": "JOANNEUM RESEARCH",
@@ -983,7 +1007,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "joanneum-214996",
+      "id": "joanneum-536108",
       "title": "Master Thesis: Sensor Fusion and Real-time Navigation for Connected Vehicles",
       "degree_level": "Master's Thesis",
       "institution": "JOANNEUM RESEARCH",
@@ -1010,7 +1034,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "infineon-769847",
+      "id": "infineon-424062",
       "title": "Master Thesis: Dynamische Batterie Charakterisierung und Modellierung (w/m/div)*",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1032,7 +1056,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "infineon-342217",
+      "id": "infineon-382630",
       "title": "Master Thesis: Elektrische Charakterisierung von Ladungsansammlungen in GaN HEMTs (w/m/div)*",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1054,7 +1078,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "infineon-342217",
+      "id": "infineon-382630",
       "title": "Masterarbeitsthema: Fehlerursachenanalyse von Laborergebnissen mit Hilfe von AI",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1078,7 +1102,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "infineon-342217",
+      "id": "infineon-382630",
       "title": "Masterarbeitsthema: Funktionale Chipstrukturen als Imprint-Indikator",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1100,7 +1124,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "infineon-342217",
+      "id": "infineon-382630",
       "title": "Masterarbeitsthema: Optimierung der Analogen Testabdeckung eines Halbleiterchips",
       "degree_level": "Master's Thesis",
       "institution": "Infineon Technologies Austria",
@@ -1122,7 +1146,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "sba-740815",
+      "id": "sba-60480",
       "title": "Master Thesis: Combinatorial Security Testing for Hardware Malware Detection and Hardware Trojans",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1149,7 +1173,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "sba-833723",
+      "id": "sba-483970",
       "title": "Master Thesis: Web Application Security Testing and Automated Content-Injection Generation",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1175,7 +1199,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "sba-326566",
+      "id": "sba-611404",
       "title": "Master Thesis: Privacy-Preserving Machine Learning and Homomorphic Encryption in Federated Systems",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1202,7 +1226,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "sba-660316",
+      "id": "sba-407982",
       "title": "Master Thesis: Cryptography Engineering and Protocol Implementations for Digital Identity & Wallets",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1228,7 +1252,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "sba-966266",
+      "id": "sba-92139",
       "title": "Master Thesis: IoT/Firmware Security Analysis and RISC-V Open CPU Core Fuzzing",
       "degree_level": "Master's Thesis",
       "institution": "SBA Research",
@@ -1255,7 +1279,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "dynatrace-232458",
+      "id": "dynatrace-927190",
       "title": "Master Thesis: Large Language Models and Retrieval-Augmented Generation for Cloud Observability",
       "degree_level": "Master's Thesis",
       "institution": "Dynatrace Research Lab",
@@ -1282,7 +1306,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "dynatrace-912714",
+      "id": "dynatrace-539465",
       "title": "Master Thesis: Automated Root-Cause Analysis and Causality Graphs in Distributed Cloud Microservices",
       "degree_level": "Master's Thesis",
       "institution": "Dynatrace Research Lab",
@@ -1309,7 +1333,7 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "dynatrace-734558",
+      "id": "dynatrace-236262",
       "title": "Master Thesis: Memory Profiling and JIT Compiler Optimization for Cloud-Native Run-times",
       "degree_level": "Master's Thesis",
       "institution": "Dynatrace Research Lab",

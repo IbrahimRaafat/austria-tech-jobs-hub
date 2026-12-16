@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T01:54:00.074765+00:00",
-  "total_count": 49,
+  "updated_at": "2026-12-16T16:39:58.783633+00:00",
+  "total_count": 45,
   "jobs": [
     {
       "id": "karriere-10037281",
@@ -32,6 +32,37 @@
         "Vienna"
       ],
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "karriere-10040106",
+      "title": "Analytics Engineer (m/w/d) - BI & Data Products",
+      "company": "karriere.at",
+      "company_logo": "https://kcdn.at/company/136/4011931/logo-karrierepage.companysquare.png",
+      "location": "Wien 2. Bezirk (Leopoldstadt)",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds the data platform and analytical products that enable informed business decisions across the group.",
+      "url": "https://www.karriere.at/jobs/10040106",
+      "source": "Karriere.at",
+      "posted_at": "2026-12-16",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 50000,
+        "max": 60000,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 50000,
+        "annual_max": 60000,
+        "raw": "EUR 50,000 - 60,000 per year",
+        "label": "€50k–60k /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-11-24"
     },
     {
       "id": "karriere-10038618",
@@ -95,37 +126,6 @@
         "Austria (Other)"
       ],
       "first_seen": "2026-11-02"
-    },
-    {
-      "id": "karriere-10040106",
-      "title": "Analytics Engineer (m/w/d) - BI & Data Products",
-      "company": "karriere.at",
-      "company_logo": "https://kcdn.at/company/136/4011931/logo-karrierepage.companysquare.png",
-      "location": "Wien 2. Bezirk (Leopoldstadt)",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds the data platform and analytical products that enable informed business decisions across the group.",
-      "url": "https://www.karriere.at/jobs/10040106",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-16",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Vienna",
-      "salary": {
-        "min": 50000,
-        "max": 60000,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 50000,
-        "annual_max": 60000,
-        "raw": "EUR 50,000 - 60,000 per year",
-        "label": "€50k–60k /yr"
-      },
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-11-24"
     },
     {
       "id": "karriere-10038403",
@@ -283,140 +283,46 @@
       "first_seen": "2026-10-28"
     },
     {
-      "id": "arbeitnow-remote-senior-uicc-euicc-esim-engineer-344013",
-      "title": "Senior UICC/eUICC/eSIM Engineer",
-      "company": "emnify",
-      "company_logo": "",
-      "location": "Berlin, DACH remote, Poland Remote",
-      "category": "Software Engineering",
-      "tags": [
-        "Product & Portfolio"
-      ],
-      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Your Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a hands-on UICC/eUICC/eSIM specialist to take ownership of the engineering, interoperability, and certification readiness of our Consumer eSIM (SGP.22) and IoT eUIC...",
-      "url": "https://www.arbeitnow.com/jobs/companies/emnify/remote-senior-uicc-euicc-esim-engineer-344013",
-      "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-16",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Remote",
-      "cities": [
-        "Remote"
-      ],
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "arbeitnow-remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "title": "Customs AI Integration & Automation Engineer (France)",
-      "company": "Customs Support Group",
-      "company_logo": "",
-      "location": "Remote job",
-      "category": "Data & AI",
-      "tags": [
-        "IT & Tech",
-        "Remote"
-      ],
-      "description": "    About Customs Support Group         Customs Support Group (CSG) is the European market leader in customs services, operating across 15 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through stron...",
-      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-16",
-      "seniority": "Lead / Manager",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Remote",
-      "cities": [
-        "Remote"
-      ],
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "jobicy-169231",
-      "title": "Site Reliability Engineer (f/m/d)",
-      "company": "ecosio",
-      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/eec17a98-221.png",
-      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Poland,  UK",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions list...",
-      "url": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2",
-      "source": "Jobicy / Stepstone Partner Network",
-      "posted_at": "2026-12-15",
-      "seniority": "Lead / Manager",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Austria (Other)",
-      "salary": {
-        "min": 115000,
-        "max": 115000,
-        "currency": "USD",
-        "period": "year",
-        "annual_min": 115000,
-        "annual_max": 115000,
-        "raw": "$115,000",
-        "label": "$115k+ /yr"
-      },
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "jobicy-169218",
+      "id": "arbeitnow-remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-374364",
       "title": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish",
       "company": "ecosio",
-      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/eec17a98-221.png",
-      "location": "Austria,  Croatia,  France,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "company_logo": "",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia, France - Remote",
       "category": "Data & AI",
-      "tags": [],
-      "description": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions list...",
-      "url": "https://jobicy.com/jobs/169218-pre-sales-technical-edi-solutions-engineer-f-m-d-with-german-or-spanish",
-      "source": "Jobicy / Stepstone Partner Network",
-      "posted_at": "2026-12-15",
+      "tags": [
+        "Sales"
+      ],
+      "description": "&lt;div&gt;\n&lt;h2 class=&quot;title&quot;&gt;Company Description&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (ED...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-374364",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-16",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
-      "city": "Austria (Other)",
-      "salary": {
-        "min": 85000,
-        "max": 85000,
-        "currency": "USD",
-        "period": "year",
-        "annual_min": 85000,
-        "annual_max": 85000,
-        "raw": "$85,000",
-        "label": "$85k+ /yr"
-      },
+      "city": "Remote",
       "cities": [
-        "Austria (Other)"
+        "Remote"
       ],
       "first_seen": "2026-12-16"
     },
     {
-      "id": "jobicy-169200",
-      "title": "Senior Solutions Engineer EMEA, GraphAware",
-      "company": "Neo4j",
-      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/d154494883ab-221.webp",
-      "location": "Europe",
+      "id": "arbeitnow-remote-staff-product-manager-authentication-442179",
+      "title": "Staff Product Manager, Authentication",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
       "category": "Data & AI",
-      "tags": [],
-      "description": "About Neo4j: Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, tru...",
-      "url": "https://jobicy.com/jobs/169200-senior-solutions-engineer-emea-graphaware-2",
-      "source": "Jobicy / Stepstone Partner Network",
-      "posted_at": "2026-12-15",
+      "tags": [
+        "Security & Compliance"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-manager-authentication-442179",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-16",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
+      "experience_level": "2-5 years exp",
       "city": "Remote",
-      "salary": {
-        "min": 125000,
-        "max": 125000,
-        "currency": "USD",
-        "period": "year",
-        "annual_min": 125000,
-        "annual_max": 125000,
-        "raw": "$125,000",
-        "label": "$125k+ /yr"
-      },
       "cities": [
         "Remote"
       ],
@@ -522,27 +428,6 @@
         "Vienna"
       ],
       "first_seen": "2026-12-12"
-    },
-    {
-      "id": "unjobs-1796792499157",
-      "title": "Internship - AI Tools and Modelling, IAEA Headquarters, Austria",
-      "company": "IAEA - International Atomic Energy Agency",
-      "company_logo": "",
-      "location": "Vienna",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "Internship - AI Tools and Modelling, IAEA Headquarters, Austria at IAEA - International Atomic Energy Agency in Vienna, Austria.",
-      "url": "https://unjobs.org/vacancies/1796792499157",
-      "source": "UNjobs.org",
-      "posted_at": "2026-12-09",
-      "seniority": "Internship / Student",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Vienna",
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-12-09"
     },
     {
       "id": "unjobs-1796274131391",
@@ -1402,21 +1287,31 @@
       "first_seen": "2026-11-09"
     },
     {
-      "id": "devjobs-ac5f16b7ff5f5fe9b159c63e5fe92cf2",
+      "id": "devjobs-098c0264104762f76e12ab54d60535e5",
       "title": "Top technologies",
       "company": "Tech Company",
       "company_logo": "",
       "location": "Vienna",
       "category": "Software Engineering",
       "tags": [],
-      "description": "Your role in the team Deliver custom reporting via SQL and BI tools to provide actionable insights and recommendations to stakeholders and leadership. Identify, understand, analyze, and interpret trends or patterns in complex data sets.",
-      "url": "https://en.devjobs.at/job/ac5f16b7ff5f5fe9b159c63e5fe92cf2",
+      "description": "Your role in the team We're seeking a talented Software Quality Assurance Engineer to join our growing team. You'll play a vital role in ensuring the quality and functionality of our software products by designing, developing, and executing comprehensive test plans.",
+      "url": "https://en.devjobs.at/job/098c0264104762f76e12ab54d60535e5",
       "source": "DEVjobs.at",
       "posted_at": "2026-12-16",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
       "city": "Vienna",
+      "salary": {
+        "min": 2500,
+        "max": 2500,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 35000,
+        "annual_max": 35000,
+        "raw": "EUR 2,500 per month",
+        "label": "€35k+ /yr"
+      },
       "cities": [
         "Vienna"
       ],
