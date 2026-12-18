@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T12:17:59.286147+00:00",
-  "total_count": 45,
+  "updated_at": "2026-12-18T11:57:39.913039+00:00",
+  "total_count": 54,
   "jobs": [
     {
       "id": "karriere-10036534",
@@ -13,10 +13,10 @@
       "description": "Engineers ensure the excellence of our intercom solutions by designing, developing, and maintaining its core business logic. They contribute to test automation, solve complex technical challenges, and act as experts across projects.",
       "url": "https://www.karriere.at/jobs/10036534",
       "source": "Karriere.at",
-      "posted_at": "2026-12-17",
-      "seniority": "Senior",
+      "posted_at": "2026-12-18",
+      "seniority": "Junior",
       "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
+      "experience_level": "0-2 years exp",
       "city": "Salzburg",
       "salary": {
         "min": 4800,
@@ -34,6 +34,99 @@
       "first_seen": "2026-12-17"
     },
     {
+      "id": "karriere-10042426",
+      "title": "Senior Business Analyst – CRM & Data Specialist m/f/x",
+      "company": "BOC Products & Services AG",
+      "company_logo": "https://kcdn.at/company/5003/1714283/logo-boc-products---services-ag.companysquare.gif",
+      "location": "Wien",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "We are an established, internationally successful B2B software manufacturer with over 250 employees from 40 different nations . Internationality and diversity are integral parts of our culture .",
+      "url": "https://www.karriere.at/jobs/10042426",
+      "source": "Karriere.at",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 3954,
+        "max": 3954,
+        "currency": "EUR",
+        "period": "month",
+        "annual_min": 55356,
+        "annual_max": 55356,
+        "raw": "EUR 3,954 per month",
+        "label": "€55.4k+ /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "karriere-10040106",
+      "title": "Analytics Engineer (m/w/d) - BI & Data Products",
+      "company": "karriere.at",
+      "company_logo": "https://kcdn.at/company/136/4011931/logo-karrierepage.companysquare.png",
+      "location": "Wien 2. Bezirk (Leopoldstadt)",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds the data platform and analytical products that enable informed business decisions across the group.",
+      "url": "https://www.karriere.at/jobs/10040106",
+      "source": "Karriere.at",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 50000,
+        "max": 60000,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 50000,
+        "annual_max": 60000,
+        "raw": "EUR 50,000 - 60,000 per year",
+        "label": "€50k–60k /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-11-24"
+    },
+    {
+      "id": "karriere-10038403",
+      "title": "Data Engineer (all genders)",
+      "company": "smaXtec animal care GmbH",
+      "company_logo": "https://kcdn.at/company/109630/3563559/logo.companysquare.png",
+      "location": "Graz",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "We are looking for a motivated Data Engineer to join our Data Engineering team. In this role, you will build reliable data models, pipelines, and data products that help teams across smaXtec make better decisions and run operational use cases with high-quality data.",
+      "url": "https://www.karriere.at/jobs/10038403",
+      "source": "Karriere.at",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Graz",
+      "salary": {
+        "min": 42000,
+        "max": 42000,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 42000,
+        "annual_max": 42000,
+        "raw": "EUR 42,000 per year",
+        "label": "€42k+ /yr"
+      },
+      "cities": [
+        "Graz"
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
       "id": "karriere-10038618",
       "title": "Cloud Data Platform Engineer (m/w/d)",
       "company": "karriere.at",
@@ -44,7 +137,7 @@
       "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds and operates the data platform that enables reliable data integration, analytics, reporting, and AI use cases across the group.",
       "url": "https://www.karriere.at/jobs/10038618",
       "source": "Karriere.at",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -76,7 +169,7 @@
       "description": "Join us for the \"Pathways to Google Data Centers\" event on 12th November, 2026, an evening in Kronstorf where you can explore high-impact career opportunities, meet the team, and see how your skilled background fits into our shared future.",
       "url": "https://www.karriere.at/jobs/10037173",
       "source": "Karriere.at",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Junior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -97,68 +190,6 @@
       "first_seen": "2026-11-02"
     },
     {
-      "id": "karriere-10040106",
-      "title": "Analytics Engineer (m/w/d) - BI & Data Products",
-      "company": "karriere.at",
-      "company_logo": "https://kcdn.at/company/136/4011931/logo-karrierepage.companysquare.png",
-      "location": "Wien 2. Bezirk (Leopoldstadt)",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds the data platform and analytical products that enable informed business decisions across the group.",
-      "url": "https://www.karriere.at/jobs/10040106",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-17",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Vienna",
-      "salary": {
-        "min": 50000,
-        "max": 60000,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 50000,
-        "annual_max": 60000,
-        "raw": "EUR 50,000 - 60,000 per year",
-        "label": "€50k–60k /yr"
-      },
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-11-24"
-    },
-    {
-      "id": "karriere-10038403",
-      "title": "Data Engineer (all genders)",
-      "company": "smaXtec animal care GmbH",
-      "company_logo": "https://kcdn.at/company/109630/3563559/logo.companysquare.png",
-      "location": "Graz",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "We are looking for a motivated Data Engineer to join our Data Engineering team. In this role, you will build reliable data models, pipelines, and data products that help teams across smaXtec make better decisions and run operational use cases with high-quality data.",
-      "url": "https://www.karriere.at/jobs/10038403",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-17",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Graz",
-      "salary": {
-        "min": 42000,
-        "max": 42000,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 42000,
-        "annual_max": 42000,
-        "raw": "EUR 42,000 per year",
-        "label": "€42k+ /yr"
-      },
-      "cities": [
-        "Graz"
-      ],
-      "first_seen": "2026-11-09"
-    },
-    {
       "id": "karriere-10041234",
       "title": "AI Engineer (m/w/d)",
       "company": "karriere.at",
@@ -169,7 +200,7 @@
       "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team operates the group's data and AI platforms, and develops shared capabilities for analytics, reporting and AI.",
       "url": "https://www.karriere.at/jobs/10041234",
       "source": "Karriere.at",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -190,6 +221,68 @@
       "first_seen": "2026-12-05"
     },
     {
+      "id": "karriere-10040669",
+      "title": "Principal Investigator Tenure-Track Equivalent (f/m/d) – AI/ML for Childhood Cancer Research",
+      "company": "St. Anna Kinderkrebsforschung CCRI - Children`s Cancer Research Institute",
+      "company_logo": "https://kcdn.at/company/15888/3473447/logo-gross.companysquare.gif",
+      "location": "Wien",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "Opportunity to establish an independent research group with a EUR 1.8 million start-up grant from the Vienna Science and Technology Fund (WWTF) At St.",
+      "url": "https://www.karriere.at/jobs/10040669",
+      "source": "Karriere.at",
+      "posted_at": "2026-12-18",
+      "seniority": "Junior",
+      "relocation_support": "Not Specified",
+      "experience_level": "8+ years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 78000,
+        "max": 78000,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 78000,
+        "annual_max": 78000,
+        "raw": "EUR 78,000 per year",
+        "label": "€78k+ /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "karriere-10040524",
+      "title": "AI Automation Specialist & Executive Assistant to the C-Level (f/m/d)",
+      "company": "Holzkern - Time for Nature GmbH",
+      "company_logo": "https://kcdn.at/company/120709/3801599/holzkern-logo-redesign-cv-final_logo-nebeneinander.companysquare.jpg",
+      "location": "Wien 21. Bezirk (Floridsdorf)",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "As our AI & Automation Specialist (f/m/d) , you will work closely with our CEO and CMO to fundamentally improve how we work through AI, automation, and technology.",
+      "url": "https://www.karriere.at/jobs/10040524",
+      "source": "Karriere.at",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "1+ years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 37000,
+        "max": 40000,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 37000,
+        "annual_max": 40000,
+        "raw": "EUR 37,000 - 40,000 per year",
+        "label": "€37k–40k /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "karriere-10039363",
       "title": "DevOps Engineer (Cloud Infrastructure)",
       "company": "AMRAX",
@@ -200,7 +293,7 @@
       "description": "Help us run and evolve the AWS infrastructure behind our spatial computing and AI products.",
       "url": "https://www.karriere.at/jobs/10039363",
       "source": "Karriere.at",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -231,7 +324,7 @@
       "description": "Austria is a full system provider and global supplier of train control technology and traffic management systems (f.",
       "url": "https://www.karriere.at/jobs/10037275",
       "source": "Karriere.at",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -252,60 +345,221 @@
       "first_seen": "2026-10-28"
     },
     {
-      "id": "arbeitnow-senior-typescript-engineer-customer-data-integrations-munich-109038",
-      "title": "Senior TypeScript Engineer: Customer Data Integrations",
-      "company": "Constructor",
+      "id": "arbeitnow-remote-test-automation-engineer-493665",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "company_logo": "",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Web App Development"
+      ],
+      "description": "&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasda...",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-18",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "arbeitnow-remote-staff-machine-learning-engineer-pricing-and-customization-61269",
+      "title": "Staff Machine Learning Engineer, Pricing and Customization",
+      "company": "Hopper",
+      "company_logo": "",
+      "location": "England - Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Travel Tech"
+      ],
+      "description": "  About the Role   As a Staff Machine Learning Engineer on Hopper's Pricing and Customization team, you'll build and improve the ML pricing and sort models behind travel products used by millions of travelers worldwide, owning them from development through real-time production de...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hopper/remote-staff-machine-learning-engineer-pricing-and-customization-61269",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "arbeitnow-remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
+      "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Platforms Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "arbeitnow-remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "AI Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "arbeitnow-remote-engineering-manager-architecture-engineering-async-321004",
+      "title": "Engineering Manager, Architecture Engineering: Async",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Architecture Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-async-321004",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "arbeitnow-remote-engineering-manager-architecture-engineering-396087",
+      "title": "Engineering Manager, Architecture Engineering",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Architecture Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-396087",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-18",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "arbeitnow-remote-backend-engineer-source-code-repository-services-ruby-354701",
+      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
+      "company": "gitlab",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "DevOps Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transfo...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-source-code-repository-services-ruby-354701",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-18",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "arbeitnow-remote-senior-product-engineer-ii-43989",
+      "title": "Senior Product Engineer II",
+      "company": "prolific",
       "company_logo": "",
       "location": "Remote",
       "category": "Data & AI",
       "tags": [
         "Engineering"
       ],
-      "description": "  Senior TypeScript Engineer: Customer Data Integrations   Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue a...",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038",
+      "description": "&lt;h1 style=&quot;text-align: center;&quot;&gt;Senior Product Engineer II&lt;/h1&gt;\n&lt;p style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-family: tahoma, arial, helvetica, sans-serif; color: rgb(126, 140, 141);&quot;&gt;Team: Engineering&amp;nbsp;&lt;/span&gt...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-ii-43989",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
       "city": "Remote",
-      "salary": {
-        "min": 90000,
-        "max": 90000,
-        "currency": "USD",
-        "period": "year",
-        "annual_min": 90000,
-        "annual_max": 90000,
-        "raw": "$90k",
-        "label": "$90k+ /yr"
-      },
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-18"
     },
     {
-      "id": "arbeitnow-remote-senior-sales-engineer-majors-germany-176094",
-      "title": "Senior Sales Engineer - Majors (Germany)",
-      "company": "Datadog",
+      "id": "arbeitnow-remote-ai-product-engineer-85443",
+      "title": "AI Product Engineer",
+      "company": "Finary",
       "company_logo": "",
       "location": "Remote",
       "category": "Data & AI",
       "tags": [
-        "Enterprise Sales Engineering"
+        "Operations"
       ],
-      "description": "&lt;p&gt;As an Enterprise Sales Engineer, you&#39;ll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You&#39;ll lead technical evaluations, deliver compelling demos, and guide customers...",
-      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-sales-engineer-majors-germany-176094",
+      "description": "  What is Finary?  Money is broken: most people’s wealth sits in products they did not choose, with fees they cannot see. We are putting a private banker in everyone’s pocket, with the same quality of advice for a €10K saver and a €10M client.  Mounir  launched Finary in 2021, an...",
+      "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-17",
-      "seniority": "Senior",
+      "posted_at": "2026-12-18",
+      "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
+      "experience_level": "2-5 years exp",
       "city": "Remote",
+      "salary": {
+        "min": 65000,
+        "max": 80000,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 65000,
+        "annual_max": 80000,
+        "raw": "EUR 65,000 - 80,000 per year",
+        "label": "€65k–80k /yr"
+      },
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-18"
     },
     {
       "id": "remotive-2091045",
@@ -367,6 +621,27 @@
       "first_seen": "2026-12-02"
     },
     {
+      "id": "unjobs-1797530448159",
+      "title": "Local Consultant - Expert in Information Systems Development for the Monitoring and Tracking System of the Open Government Alliance Honduras (SIMAGAH), Vienna",
+      "company": "UNODC - Office on Drugs and Crime",
+      "company_logo": "",
+      "location": "Vienna",
+      "category": "Software Engineering",
+      "tags": [],
+      "description": "Local Consultant - Expert in Information Systems Development for the Monitoring and Tracking System of the Open Government Alliance Honduras (SIMAGAH), Vienna at UNODC - Office on Drugs and Crime in Vienna, Austria.",
+      "url": "https://unjobs.org/vacancies/1797530448159",
+      "source": "UNjobs.org",
+      "posted_at": "2026-12-17",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Vienna",
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "unjobs-1797444054944",
       "title": "Individual Contractor – Support to the Chief and the  Substantive Officer of CSS/CEB (in the context of the TRACK online bibliographic database and repository for data derived from the UNCAC IRM, Vienna",
       "company": "UNODC - Office on Drugs and Crime",
@@ -407,27 +682,6 @@
         "Vienna"
       ],
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "unjobs-1797051693072",
-      "title": "Consultant - Data centre Virtualization and Storage Expert, IAEA Headquarters, Austria",
-      "company": "IAEA - International Atomic Energy Agency",
-      "company_logo": "",
-      "location": "Vienna",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "Consultant - Data centre Virtualization and Storage Expert, IAEA Headquarters, Austria at IAEA - International Atomic Energy Agency in Vienna, Austria.",
-      "url": "https://unjobs.org/vacancies/1797051693072",
-      "source": "UNjobs.org",
-      "posted_at": "2026-12-12",
-      "seniority": "Internship / Student",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Vienna",
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-12-12"
     },
     {
       "id": "unjobs-1796274131391",
@@ -586,7 +840,7 @@
       "description": "Our technology gives senior living and care teams greater visibility into resident wellbeing, movement, sleep, and care delivery, helping them respond faster, work more efficiently, and provide more bespoke care.",
       "url": "https://thehub.io/jobs/6b1ab0ee435efcc7a73a64ce",
       "source": "TheHub.io",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -607,7 +861,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/270960",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -638,7 +892,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of AIT and Advanced Computing Austria. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/274913",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -669,7 +923,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of AIT and Advanced Computing Austria. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/274914",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -700,7 +954,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274676",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -731,7 +985,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274677",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -762,7 +1016,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAs Austria's largest research and technology organisation for applied research, we have set ourselves the goal of making substantial contributions to solving the major challenges of our time, climate change and digitisation. To achieve our goal...",
       "url": "https://jobs.ait.ac.at/Job/274678",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -793,7 +1047,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274425",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -824,7 +1078,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274428",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -855,7 +1109,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274429",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -886,7 +1140,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274430",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -917,7 +1171,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274427",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -948,7 +1202,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274379",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -979,7 +1233,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/273301",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1010,7 +1264,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/273190",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1041,7 +1295,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of Advanced Computing Austria and AIT. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/273043",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1072,7 +1326,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of Advanced Computing Austria and AIT.  It brings together top-level expertise in high-performance computing, artif...",
       "url": "https://jobs.ait.ac.at/Job/273044",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1103,7 +1357,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of AIT and Advanced Computing Austria. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/266176",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1157,44 +1411,6 @@
         "Vienna"
       ],
       "first_seen": "2026-12-02"
-    },
-    {
-      "id": "prewave-2862498",
-      "title": "Principal Software Engineer, Public Sector (f/m/d)",
-      "company": "Prewave - Public Sector",
-      "company_logo": "",
-      "location": "Vienna",
-      "category": "Data & AI",
-      "tags": [
-        "Python",
-        "TypeScript",
-        "React",
-        "Node.js",
-        "Kubernetes",
-        "PostgreSQL"
-      ],
-      "description": "Most companies find out about supplier insolvencies, cyber attacks, factory fires or floods that affect their supply chain when it's already a crisis. Prewave exists to change that. We're an AI-native company giving BMW Group, Hilti and Lufthansa real-time visibility into supply ...",
-      "url": "https://prewave.jobs.personio.com/job/2862498?language=en",
-      "source": "Prewave (Personio)",
-      "posted_at": "2026-10-27",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Vienna",
-      "salary": {
-        "min": 75000,
-        "max": 75000,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 75000,
-        "annual_max": 75000,
-        "raw": "eur 75,000",
-        "label": "€75k+ /yr"
-      },
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-10-31"
     },
     {
       "id": "prewave-2929511",
@@ -1287,31 +1503,21 @@
       "first_seen": "2026-11-09"
     },
     {
-      "id": "devjobs-098c0264104762f76e12ab54d60535e5",
+      "id": "devjobs-505469151ecfc5c8a4f1a567ab7b3778",
       "title": "Top technologies",
       "company": "Tech Company",
       "company_logo": "",
       "location": "Vienna",
       "category": "Software Engineering",
       "tags": [],
-      "description": "Your role in the team We're seeking a talented Software Quality Assurance Engineer to join our growing team. You'll play a vital role in ensuring the quality and functionality of our software products by designing, developing, and executing comprehensive test plans.",
-      "url": "https://en.devjobs.at/job/098c0264104762f76e12ab54d60535e5",
+      "description": "Your role in the team Sportradar's Audiovisual unit is responsible for developing and providing clients with high-quality streaming services. Interdependent teams and a mature infrastructure require an active communicator, a knowledgeable enabler, and someone who keeps the...",
+      "url": "https://en.devjobs.at/job/505469151ecfc5c8a4f1a567ab7b3778",
       "source": "DEVjobs.at",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
       "city": "Vienna",
-      "salary": {
-        "min": 2500,
-        "max": 2500,
-        "currency": "EUR",
-        "period": "month",
-        "annual_min": 35000,
-        "annual_max": 35000,
-        "raw": "EUR 2,500 per month",
-        "label": "€35k+ /yr"
-      },
       "cities": [
         "Vienna"
       ],
