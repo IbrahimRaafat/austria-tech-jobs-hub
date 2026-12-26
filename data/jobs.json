@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T12:59:36.550073+00:00",
-  "total_count": 62,
+  "updated_at": "2026-12-26T12:19:50.319759+00:00",
+  "total_count": 53,
   "jobs": [
     {
       "id": "karriere-10037281",
@@ -13,7 +13,7 @@
       "description": "With its multicultural team of diverse backgrounds, Hitachi Rail in Austria supports domestic and international rail operators with technologies and expertise in the field of signaling technology.",
       "url": "https://www.karriere.at/jobs/10037281",
       "source": "Karriere.at",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "3+ years exp",
@@ -34,6 +34,37 @@
       "first_seen": "2026-12-25"
     },
     {
+      "id": "karriere-10040106",
+      "title": "Analytics Engineer (m/w/d) - BI & Data Products",
+      "company": "karriere.at",
+      "company_logo": "https://kcdn.at/company/136/4011931/logo-karrierepage.companysquare.png",
+      "location": "Wien 2. Bezirk (Leopoldstadt)",
+      "category": "Data & AI",
+      "tags": [],
+      "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds the data platform and analytical products that enable informed business decisions across the group.",
+      "url": "https://www.karriere.at/jobs/10040106",
+      "source": "Karriere.at",
+      "posted_at": "2026-12-26",
+      "seniority": "Senior",
+      "relocation_support": "Not Specified",
+      "experience_level": "5+ years exp",
+      "city": "Vienna",
+      "salary": {
+        "min": 50000,
+        "max": 60000,
+        "currency": "EUR",
+        "period": "year",
+        "annual_min": 50000,
+        "annual_max": 60000,
+        "raw": "EUR 50,000 - 60,000 per year",
+        "label": "€50k–60k /yr"
+      },
+      "cities": [
+        "Vienna"
+      ],
+      "first_seen": "2026-11-24"
+    },
+    {
       "id": "karriere-10038618",
       "title": "Cloud Data Platform Engineer (m/w/d)",
       "company": "karriere.at",
@@ -44,7 +75,7 @@
       "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds and operates the data platform that enables reliable data integration, analytics, reporting, and AI use cases across the group.",
       "url": "https://www.karriere.at/jobs/10038618",
       "source": "Karriere.at",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -66,37 +97,6 @@
       "first_seen": "2026-11-10"
     },
     {
-      "id": "karriere-10037173",
-      "title": "Water Treatment Technician, Data Centers",
-      "company": "Google",
-      "company_logo": "https://kcdn.at/company/18996/4102235/untitled-1-1x_1-1.companysquare.png",
-      "location": "Kronstorf",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "Join us for the \"Pathways to Google Data Centers\" event on 12th November, 2026, an evening in Kronstorf where you can explore high-impact career opportunities, meet the team, and see how your skilled background fits into our shared future.",
-      "url": "https://www.karriere.at/jobs/10037173",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-25",
-      "seniority": "Junior",
-      "relocation_support": "Not Specified",
-      "experience_level": "2+ years exp",
-      "city": "Austria (Other)",
-      "salary": {
-        "min": 62000,
-        "max": 63500,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 62000,
-        "annual_max": 63500,
-        "raw": "EUR 62,000 - 63,500 per year",
-        "label": "€62k–63.5k /yr"
-      },
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-11-02"
-    },
-    {
       "id": "karriere-10042426",
       "title": "Senior Business Analyst – CRM & Data Specialist m/f/x",
       "company": "BOC Products & Services AG",
@@ -107,7 +107,7 @@
       "description": "We are an established, internationally successful B2B software manufacturer with over 250 employees from 40 different nations . Internationality and diversity are integral parts of our culture .",
       "url": "https://www.karriere.at/jobs/10042426",
       "source": "Karriere.at",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -128,37 +128,6 @@
       "first_seen": "2026-12-18"
     },
     {
-      "id": "karriere-10040106",
-      "title": "Analytics Engineer (m/w/d) - BI & Data Products",
-      "company": "karriere.at",
-      "company_logo": "https://kcdn.at/company/136/4011931/logo-karrierepage.companysquare.png",
-      "location": "Wien 2. Bezirk (Leopoldstadt)",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team builds the data platform and analytical products that enable informed business decisions across the group.",
-      "url": "https://www.karriere.at/jobs/10040106",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-25",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Vienna",
-      "salary": {
-        "min": 50000,
-        "max": 60000,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 50000,
-        "annual_max": 60000,
-        "raw": "EUR 50,000 - 60,000 per year",
-        "label": "€50k–60k /yr"
-      },
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-11-24"
-    },
-    {
       "id": "karriere-10038403",
       "title": "Data Engineer (all genders)",
       "company": "smaXtec animal care GmbH",
@@ -169,7 +138,7 @@
       "description": "We are looking for a motivated Data Engineer to join our Data Engineering team. In this role, you will build reliable data models, pipelines, and data products that help teams across smaXtec make better decisions and run operational use cases with high-quality data.",
       "url": "https://www.karriere.at/jobs/10038403",
       "source": "Karriere.at",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -190,37 +159,6 @@
       "first_seen": "2026-11-09"
     },
     {
-      "id": "karriere-10041299",
-      "title": "CIO/CTO – Head of Data, Systems & Software",
-      "company": "Tamburi Holding GmbH",
-      "company_logo": "https://kcdn.at/company/158234/4122139/logo_tamburi_300dpi_rgb.companysquare.jpg",
-      "location": "Wien",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "On the product side , you set architectural direction across smart locker systems, customer-facing mobile apps, websites, onboarding portals, internal service-center tools, and ERP systems.",
-      "url": "https://www.karriere.at/jobs/10041299",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-25",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "7+ years exp",
-      "city": "Vienna",
-      "salary": {
-        "min": 100000,
-        "max": 100000,
-        "currency": "EUR",
-        "period": "year",
-        "annual_min": 100000,
-        "annual_max": 100000,
-        "raw": "EUR 100,000 per year",
-        "label": "€100k+ /yr"
-      },
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-12-24"
-    },
-    {
       "id": "karriere-10041234",
       "title": "AI Engineer (m/w/d)",
       "company": "karriere.at",
@@ -231,7 +169,7 @@
       "description": "At norika, karriere.at, hokify and jobs.at bring together their expertise to connect people and employers. Our central Data & AI team operates the group's data and AI platforms, and develops shared capabilities for analytics, reporting and AI.",
       "url": "https://www.karriere.at/jobs/10041234",
       "source": "Karriere.at",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -252,37 +190,6 @@
       "first_seen": "2026-12-05"
     },
     {
-      "id": "karriere-10037729",
-      "title": "AI & Automation Engineer (f/m/x)",
-      "company": "MP Corporate Finance GmbH",
-      "company_logo": "https://kcdn.at/company/23941/3796670/untitled-design--2-.companysquare.png",
-      "location": "Wien",
-      "category": "Data & AI",
-      "tags": [],
-      "description": "You don't just enjoy writing code -- you want to see it used on live deals ? You thrive in a fast-paced, dynamic environment where finance meets technology ? Working alongside colleagues from more than 25 countries on cross-border M&A transactions across Europe is something that...",
-      "url": "https://www.karriere.at/jobs/10037729",
-      "source": "Karriere.at",
-      "posted_at": "2026-12-25",
-      "seniority": "Senior",
-      "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
-      "city": "Vienna",
-      "salary": {
-        "min": 3143,
-        "max": 3143,
-        "currency": "EUR",
-        "period": "month",
-        "annual_min": 44002,
-        "annual_max": 44002,
-        "raw": "EUR 3,143 per month",
-        "label": "€44k+ /yr"
-      },
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-12-21"
-    },
-    {
       "id": "karriere-10039363",
       "title": "DevOps Engineer (Cloud Infrastructure)",
       "company": "AMRAX",
@@ -293,7 +200,7 @@
       "description": "Help us run and evolve the AWS infrastructure behind our spatial computing and AI products.",
       "url": "https://www.karriere.at/jobs/10039363",
       "source": "Karriere.at",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -324,7 +231,7 @@
       "description": "Austria is a full system provider and global supplier of train control technology and traffic management systems (f.",
       "url": "https://www.karriere.at/jobs/10037275",
       "source": "Karriere.at",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2+ years exp",
@@ -345,53 +252,54 @@
       "first_seen": "2026-10-28"
     },
     {
-      "id": "arbeitnow-remote-endear-product-manager-222971",
-      "title": "Endear - Product Manager",
-      "company": "Eleve Talent",
+      "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-427375",
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "company": "Makersite GmbH",
       "company_logo": "",
-      "location": "Remote",
+      "location": "Remote job",
       "category": "Data & AI",
       "tags": [
-        "Endear"
+        "Technology",
+        "Remote"
       ],
-      "description": "  Our Story   At Endear, we’re building the first modern CRM for retail teams, starting with the frontline.    Our software helps retail teams build stronger customer relationships through thoughtful, intuitive technology. From clienteling and customer capture to appointments and...",
-      "url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-endear-product-manager-222971",
+      "description": "  Job Title: (Senior) Python Engineer (m/f/x)    Location: EU    (Remote)          Who You’ll Work For:       At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we e...",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-25",
-      "seniority": "Lead / Manager",
+      "posted_at": "2026-12-26",
+      "seniority": "Senior",
       "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
+      "experience_level": "5+ years exp",
       "city": "Remote",
       "salary": {
-        "min": 140000,
-        "max": 170000,
-        "currency": "USD",
+        "min": 75000,
+        "max": 85000,
+        "currency": "EUR",
         "period": "year",
-        "annual_min": 140000,
-        "annual_max": 170000,
-        "raw": "$140,000-$170,000",
-        "label": "$140k–170k /yr"
+        "annual_min": 75000,
+        "annual_max": 85000,
+        "raw": "EUR 75,000 - 85,000 per year",
+        "label": "€75k–85k /yr"
       },
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
-      "id": "arbeitnow-remote-senior-product-engineer-germany-133291",
-      "title": "Senior Product Engineer (m/f/x)",
-      "company": "Makersite GmbH",
+      "id": "arbeitnow-remote-senior-staff-product-engineer-full-stack-koln-26050",
+      "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+      "company": "epilot GmbH",
       "company_logo": "",
       "location": "Remote job",
       "category": "Frontend",
       "tags": [
-        "Product",
+        "Tech",
         "Remote"
       ],
-      "description": " Senior Product Engineer (m/f/x)&nbsp;  Location: EU/UK&nbsp;  (Remote)&nbsp;  EUR 70,000 – EUR 100,000&nbsp;  &nbsp;    Who You’ll Work For  :   &nbsp;   &nbsp;   At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading...",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
+      "description": "   Are you ready to be a technology leader in the SaaS space? Join epilot!     We are looking for product minded engineers not only coders. We're seeking builders who bridge technical expertise with product strategy. If you're passionate about impactful software, apply now! (Lear...",
+      "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -399,11 +307,11 @@
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
-      "id": "arbeitnow-senior-product-manager-agent-tools-munich-394177",
-      "title": "Senior Product Manager: Agent Tools",
+      "id": "arbeitnow-project-manager-data-science-integrations-munich-459438",
+      "title": "Project Manager - Data Science Integrations",
       "company": "Constructor",
       "company_logo": "",
       "location": "Remote",
@@ -411,72 +319,133 @@
       "tags": [
         "Product"
       ],
-      "description": " Senior Product Manager, Agent Tools  About You  You build tools for business users, such as merchandisers or category managers. You have shipped analytics, setup or review tools that people use every day without help from engineers. You know how AI agents make mistakes. You can ...",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177",
+      "description": "   Project Manager - Data Science Integrations - Remote     About You  We are looking for a Project Manager to help coordinate and scale our Data Science Integrations organization — a critical part of how Constructor continuously improves customer outcomes through experimentation...",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-25",
-      "seniority": "Senior",
+      "posted_at": "2026-12-26",
+      "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
+      "experience_level": "2-5 years exp",
       "city": "Remote",
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
-      "id": "arbeitnow-remote-senior-software-engineer-database-reliability-175150",
-      "title": "Senior Software Engineer, Database Reliability",
-      "company": "LangChain",
+      "id": "arbeitnow-remote-ai-process-forward-deployed-engineer-62163",
+      "title": "AI Process Forward Deployed Engineer",
+      "company": "Camunda",
       "company_logo": "",
       "location": "Remote",
       "category": "Data & AI",
       "tags": [
-        "Engineering"
+        "Sales"
       ],
-      "description": "  About Us   At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give developers and ...",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
+      "description": " Camunda is  the enterprise platform for agentic orchestration , enabling organizations to coordinate  AI agents, people, and systems  across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control...",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
       "source": "Arbeitnow / Indeed Network",
-      "posted_at": "2026-12-25",
-      "seniority": "Senior",
+      "posted_at": "2026-12-26",
+      "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
-      "experience_level": "5+ years exp",
+      "experience_level": "2-5 years exp",
       "city": "Remote",
       "cities": [
         "Remote"
       ],
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
-      "id": "jobicy-171419",
-      "title": "Mobile Application Developer",
-      "company": "BJAK",
-      "company_logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/3597740ddc1e-221.webp",
-      "location": "Austria",
-      "category": "Software Engineering",
-      "tags": [],
-      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in th...",
-      "url": "https://jobicy.com/jobs/171419-mobile-application-developer-2",
-      "source": "Jobicy / Stepstone Partner Network",
-      "posted_at": "2026-12-25",
+      "id": "arbeitnow-remote-manager-developer-advocacy-emea-11566",
+      "title": "Manager, Developer Advocacy, EMEA",
+      "company": "Temporal Technologies",
+      "company_logo": "",
+      "location": "United Kingdom (Remote)",
+      "category": "Data & AI",
+      "tags": [
+        "Developer Relations"
+      ],
+      "description": "  About the Role   We’re looking for someone to run Developer Advocacy in EMEA. You’ll get to shape how developers across the region first find Temporal, and you’ll also see it through to the other end, helping our biggest customers build serious systems on it.  You’ll manage a t...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/temporal-technologies/remote-manager-developer-advocacy-emea-11566",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-26",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "arbeitnow-remote-sr-data-platform-engineer-448429",
+      "title": "Sr Data Platform Engineer",
+      "company": "dataiku",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Enterprise Data & Analytics"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.dataiku.com/?utm_source=newswire&amp;amp;utm_medium=press-release&amp;amp;utm_campaign=PlatformforAISuccess&quot; target=&quot;_blank&quot;&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the en...",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-26",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
-      "city": "Austria (Other)",
-      "salary": {
-        "min": 105000,
-        "max": 105000,
-        "currency": "USD",
-        "period": "year",
-        "annual_min": 105000,
-        "annual_max": 105000,
-        "raw": "$105,000",
-        "label": "$105k+ /yr"
-      },
+      "city": "Remote",
       "cities": [
-        "Austria (Other)"
+        "Remote"
       ],
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "arbeitnow-group-product-manager-paris-173600",
+      "title": "Group Product Manager 🇫🇷",
+      "company": "Pennylane SAS",
+      "company_logo": "",
+      "location": "All France (remote)",
+      "category": "Data & AI",
+      "tags": [
+        "Product"
+      ],
+      "description": "   Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)?  Are you looking for a work environment that values trust, proactivity, and autonomy?  Are our  Engineering principles  aligned with your vision?  Then Pennylan...",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/group-product-manager-paris-173600",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-26",
+      "seniority": "Lead / Manager",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "arbeitnow-devops-engineer-w-m-remote-134332",
+      "title": "DevOps Engineer W/M (remote) 🇪🇺",
+      "company": "Pennylane SAS",
+      "company_logo": "",
+      "location": "Remote",
+      "category": "Data & AI",
+      "tags": [
+        "Tech"
+      ],
+      "description": " Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)?  Are you looking for a work environment that values trust, proactivity, and autonomy?  Are our  Engineering principles  aligned with your vision?  Then Pennylane ...",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+      "source": "Arbeitnow / Indeed Network",
+      "posted_at": "2026-12-26",
+      "seniority": "Mid-Level",
+      "relocation_support": "Not Specified",
+      "experience_level": "2-5 years exp",
+      "city": "Remote",
+      "cities": [
+        "Remote"
+      ],
+      "first_seen": "2026-12-26"
     },
     {
       "id": "remotive-2091138",
@@ -501,16 +470,6 @@
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
       "city": "Remote",
-      "salary": {
-        "min": 156000,
-        "max": 224300,
-        "currency": "USD",
-        "period": "year",
-        "annual_min": 156000,
-        "annual_max": 224300,
-        "raw": "usd 156,000 - 224,300",
-        "label": "$156k–224.3k /yr"
-      },
       "cities": [
         "Remote"
       ],
@@ -574,197 +533,6 @@
         "Remote"
       ],
       "first_seen": "2026-12-02"
-    },
-    {
-      "id": "jobleads-embedded-software-lifecycle-engineer-80-100--lavamund--ee0be93ee4d9003e09cff8fbf7085044d",
-      "title": "Embedded Software Lifecycle Engineer (80- 100%)",
-      "company": "all about automation",
-      "company_logo": "",
-      "location": "Lavamünd",
-      "category": "Software Engineering",
-      "tags": [],
-      "description": "Embedded Software Lifecycle Engineer (80- 100%) at all about automation in Lavamünd. Vor Ort, EUR 60.000 - 80.000, Flexible working hours, Home office options, Ergonomic workplaces, +1",
-      "url": "https://www.jobleads.com/at/job/embedded-software-lifecycle-engineer-80-100--lavamund--ee0be93ee4d9003e09cff8fbf7085044d",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Carinthia",
-      "cities": [
-        "Carinthia"
-      ],
-      "first_seen": "2026-12-25"
-    },
-    {
-      "id": "jobleads-embedded-software-lifecycle-engineer-flexible-hours--lavamund--e010cfb1bdaf4a4a26556c7eaec68e86a",
-      "title": "Embedded Software Lifecycle Engineer — Flexible Hours",
-      "company": "all about automation",
-      "company_logo": "",
-      "location": "Lavamünd",
-      "category": "Software Engineering",
-      "tags": [],
-      "description": "Embedded Software Lifecycle Engineer — Flexible Hours at all about automation in Lavamünd. Hybrid, EUR 60.000 - 80.000, Flexible working hours, Home office options, Ergonomic workplaces, +1",
-      "url": "https://www.jobleads.com/at/job/embedded-software-lifecycle-engineer-flexible-hours--lavamund--e010cfb1bdaf4a4a26556c7eaec68e86a",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Carinthia",
-      "cities": [
-        "Carinthia"
-      ],
-      "first_seen": "2026-12-25"
-    },
-    {
-      "id": "jobleads-application-engineer-software--graz--ee3e46b21027253b75d72a91e607eba9c",
-      "title": "Application Engineer (Software)",
-      "company": "Renesas Electronics Corp.",
-      "company_logo": "",
-      "location": "Graz",
-      "category": "Software Engineering",
-      "tags": [],
-      "description": "Application Engineer (Software) at Renesas Electronics Corp. in Graz. Vor Ort, EUR 45.000 - 65.000",
-      "url": "https://www.jobleads.com/at/job/application-engineer-software--graz--ee3e46b21027253b75d72a91e607eba9c",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Graz",
-      "cities": [
-        "Graz"
-      ],
-      "first_seen": "2026-12-25"
-    },
-    {
-      "id": "jobleads-software-engineer-linux-austria--austria--e5464db36244672f4363b59c4a3ffcb26",
-      "title": "Software Engineer Linux Austria",
-      "company": "Resourcing Life Science",
-      "company_logo": "",
-      "location": "Österreich",
-      "category": "Software Engineering",
-      "tags": [
-        "Linux"
-      ],
-      "description": "Software Engineer Linux Austria at Resourcing Life Science in Österreich. Vor Ort, EUR 45.000 - 65.000",
-      "url": "https://www.jobleads.com/at/job/software-engineer-linux-austria--austria--e5464db36244672f4363b59c4a3ffcb26",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Austria (Other)",
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-12-25"
-    },
-    {
-      "id": "jobleads-software-engineer--wien--e3bdbe23828a9d3380f0dce897d18fd9d",
-      "title": "Software Engineer",
-      "company": "Noir",
-      "company_logo": "",
-      "location": "Wien",
-      "category": "Software Engineering",
-      "tags": [],
-      "description": "Software Engineer at Noir in Wien. Hybrid, EUR 55.000 - 75.000, Flexible working hours, Professional development",
-      "url": "https://www.jobleads.com/at/job/software-engineer--wien--e3bdbe23828a9d3380f0dce897d18fd9d",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Vienna",
-      "cities": [
-        "Vienna"
-      ],
-      "first_seen": "2026-12-25"
-    },
-    {
-      "id": "jobleads-web-engineer-fullstack--perchtoldsdorf--eddd2a54977aff00ccac395ead010c690",
-      "title": "Web Engineer Fullstack",
-      "company": "Spherical Elephant GmbH",
-      "company_logo": "",
-      "location": "Perchtoldsdorf",
-      "category": "Frontend",
-      "tags": [],
-      "description": "Web Engineer Fullstack at Spherical Elephant GmbH in Perchtoldsdorf. Hybrid, EUR 43.533 - 53.207",
-      "url": "https://www.jobleads.com/at/job/web-engineer-fullstack--perchtoldsdorf--eddd2a54977aff00ccac395ead010c690",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Austria (Other)",
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-12-25"
-    },
-    {
-      "id": "jobleads-devops-platform-engineer-automation-flexible-work--gemeinde-klaus--eef5e5b9b4b4aa8ad19fefa80a6f261a3",
-      "title": "DevOps Platform Engineer – Automation & Flexible Work",
-      "company": "Omicron",
-      "company_logo": "",
-      "location": "Gemeinde Klaus",
-      "category": "DevOps & Cloud",
-      "tags": [],
-      "description": "DevOps Platform Engineer – Automation & Flexible Work at Omicron in Gemeinde Klaus. Vor Ort, EUR 55.000 - 75.000, Flexible work models, Learning and development, Wellbeing support, +3",
-      "url": "https://www.jobleads.com/at/job/devops-platform-engineer-automation-flexible-work--gemeinde-klaus--eef5e5b9b4b4aa8ad19fefa80a6f261a3",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Austria (Other)",
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-12-25"
-    },
-    {
-      "id": "jobleads-devops-engineer-toolchain-automation-80-100-f-m-x--gemeinde-klaus--e28a22d9449f99a20c2ebde69282e6afd",
-      "title": "DevOps Engineer – Toolchain & Automation, 80-100% (f/m/x)",
-      "company": "Omicron",
-      "company_logo": "",
-      "location": "Gemeinde Klaus",
-      "category": "DevOps & Cloud",
-      "tags": [],
-      "description": "DevOps Engineer – Toolchain & Automation, 80-100% (f/m/x) at Omicron in Gemeinde Klaus. Vor Ort, EUR 55.000 - 75.000, Flexible work models, Learning and development, Wellbeing support, +3",
-      "url": "https://www.jobleads.com/at/job/devops-engineer-toolchain-automation-80-100-f-m-x--gemeinde-klaus--e28a22d9449f99a20c2ebde69282e6afd",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Austria (Other)",
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-12-25"
-    },
-    {
-      "id": "jobleads-desktop-support-engineer--austria--ed7efb7061e93cef91b99e9b224457df0",
-      "title": "Desktop Support Engineer",
-      "company": "Total IT Global",
-      "company_logo": "",
-      "location": "Österreich",
-      "category": "Software Engineering",
-      "tags": [],
-      "description": "Desktop Support Engineer at Total IT Global in Österreich. Vor Ort, EUR 34.000 - 48.000",
-      "url": "https://www.jobleads.com/at/job/desktop-support-engineer--austria--ed7efb7061e93cef91b99e9b224457df0",
-      "source": "JobLeads.com",
-      "posted_at": "2026-12-25",
-      "seniority": "Mid-Level",
-      "relocation_support": "Not Specified",
-      "experience_level": "2-5 years exp",
-      "city": "Austria (Other)",
-      "cities": [
-        "Austria (Other)"
-      ],
-      "first_seen": "2026-12-25"
     },
     {
       "id": "unjobs-1798002113604",
@@ -1038,7 +806,7 @@
       "description": "Our technology gives senior living and care teams greater visibility into resident wellbeing, movement, sleep, and care delivery, helping them respond faster, work more efficiently, and provide more bespoke care.",
       "url": "https://thehub.io/jobs/6b1ab0ee435efcc7a73a64ce",
       "source": "TheHub.io",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1059,7 +827,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/270960",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1090,7 +858,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of AIT and Advanced Computing Austria. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/274913",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1121,7 +889,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of AIT and Advanced Computing Austria. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/274914",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1152,7 +920,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274676",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1183,7 +951,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274677",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1214,7 +982,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAs Austria's largest research and technology organisation for applied research, we have set ourselves the goal of making substantial contributions to solving the major challenges of our time, climate change and digitisation. To achieve our goal...",
       "url": "https://jobs.ait.ac.at/Job/274678",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1245,7 +1013,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274425",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1276,7 +1044,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274428",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1307,7 +1075,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274429",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1338,7 +1106,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274430",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Lead / Manager",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1369,7 +1137,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274427",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1400,7 +1168,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/274379",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1431,7 +1199,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/273301",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1462,7 +1230,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nThe AIT Austrian Institute of Technology is Austria’s largest Research and Technology Organisation (RTO). We aim to transform scientific excellence into innovation with impact. Together with our partners, we develop technologies and solutions f...",
       "url": "https://jobs.ait.ac.at/Job/273190",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Internship / Student",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1493,7 +1261,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of Advanced Computing Austria and AIT. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/273043",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1524,7 +1292,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of Advanced Computing Austria and AIT.  It brings together top-level expertise in high-performance computing, artif...",
       "url": "https://jobs.ait.ac.at/Job/273044",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Senior",
       "relocation_support": "Not Specified",
       "experience_level": "5+ years exp",
@@ -1555,7 +1323,7 @@
       "description": "Vacancies\nSearch\nSign in / Sign up\n\nAI:AT – the AI Factory Austria – is making Austria a hotspot for Artificial Intelligence in Europe.\n\n \n\nAI:AT is a joint project of AIT and Advanced Computing Austria. It brings together top-level expertise in high-performance computing, artifi...",
       "url": "https://jobs.ait.ac.at/Job/266176",
       "source": "AIT Austrian Institute of Technology",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
@@ -1711,7 +1479,7 @@
       "description": "Your role in the team As AI Project Manager, you will lead the ACE4ACE (Allianz Customer Excellence for Allianz Central Europe) transformation program and drive the AI agenda across our Operating Entities (OEs) in Central Europe—scaling AI across the entire insurance value chain...",
       "url": "https://en.devjobs.at/job/97db9c6ea199a3252465861ea372f4f8",
       "source": "DEVjobs.at",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-26",
       "seniority": "Mid-Level",
       "relocation_support": "Not Specified",
       "experience_level": "2-5 years exp",
